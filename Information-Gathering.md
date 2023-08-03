@@ -14,6 +14,8 @@ To mitigate the impact of lost and found items in universities, innovative solut
 
 Ultimately, addressing the issue of lost and found objects in universities requires a collective effort from the entire campus community. By fostering a culture of care, responsibility, and cooperation, universities can create an environment where the return of lost items becomes a priority, resulting in a more harmonious and organized campus life for everyone involved.
 
+
+
 * The EAFIT university's lost and found system is managed by the surveillance department in block 3. In this office, any object such as cards, cell phones, headphones, computers, books, accessories, academic material, etc, can be delivered by any member of the university community to the security personnel where it will be kept together with the information of the person who found it, the place where it was found, the date and a brief description of the lost item. 
 * This same lost and found service is also found in the university library, where you can inquire about lost items with the library staff. However, one of the shortcomings observed in this service is that **the process of claiming an item can be delayed**, since searching for the object among many others could take much time and even more considering that the security personnel work with a physical record.
 
