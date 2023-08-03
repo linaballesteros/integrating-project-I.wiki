@@ -1,6 +1,6 @@
-# SeekU
+# SeekU :label:
 
-## Team Members:
+## Team Members: :pushpin:
 * Juan Esteban Garcia Galvis
 * David Grisales Posada
 * Lina Sofía Ballesteros Merchán
@@ -13,6 +13,6 @@ Is a service for EAFIT users who have lost their objects in campus. It is called
 
 ![ProductVision](https://github.com/linaballesteros/integrating-project-I/assets/140737132/beeabca7-b514-4899-9b89-136fff628130)
 
-## Miro Link: 
+## Miro Link: :paperclip:
 * https://miro.com/welcomeonboard/TjFSckthRmhGSHphR1F0dlMyTEpibElJMG1ZYllMZjBLVnFjQVFaWlNwT3BKekdnRFNpTUVBbGRPWVVDMDN4a3wzNDU4NzY0NTMyMTkwMDI1ODY0fDI=?share_link_id=929346862311
 
