@@ -33,7 +33,6 @@ In order to have a broader perspective of the impact that this application could
 
 
 
-<h1>
 ****
 # References
 ## Anna Fodorova (2004) Lost and found: The fear and thrill of loss, Psychodynamic Practice, 10:1, 107-118, DOI: [10.1080/14753630310001650294](https://doi.org/10.1080/14753630310001650294)
