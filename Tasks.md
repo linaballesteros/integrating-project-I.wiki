@@ -56,11 +56,20 @@ In order to have a broader perspective of the impact that this application could
 
 ****
 # References
-## Anna Fodorova (2004) Lost and found: The fear and thrill of loss, Psychodynamic Practice, 10:1, 107-118, DOI: [10.1080/14753630310001650294](https://doi.org/10.1080/14753630310001650294)
+### Anna Fodorova (2004) Lost and found: The fear and thrill of loss, Psychodynamic Practice, 10:1, 107-118, DOI: [10.1080/14753630310001650294](https://doi.org/10.1080/14753630310001650294)
 
 # Moscow
 ## Link
------------------------------------------------------------------------------------------
+### The 12 selected requirements:
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/6dc1f7a6-1fa3-4a0d-9886-e56c4fecccf4)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/6f167618-370d-406f-bcfc-2098a92ba239)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/41fb8f9d-4f90-4be6-b7bd-8f541e1cf9b6)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/54af0c08-89aa-4aed-a8d6-0e4648ac1df3)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/13b5f68c-e20a-457f-b27f-b1304805f120)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/25977334-9077-4b1b-bde8-0cad7d65a0ae)
+-------------------------------------------------------------------------------------
+### Full requirements list:
+----------------------------------------------------------------------------------------
 https://docs.google.com/spreadsheets/d/1qPrPEBsKtNUSGu9q8229FEHC-XWQRmn-/edit?usp=sharing&ouid=106478439039756498427&rtpof=true&sd=true
 -----------------------------------------------------------------------------------------
 
