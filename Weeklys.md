@@ -1,4 +1,4 @@
-# Week 2
+# Week 2 :dart:
 ## What did you do last week?
 
 * Formed our group
@@ -14,7 +14,7 @@
 * Losing our first class caused us to have less time to do the activities
 
 ------------------------------------
-# Week 3
+# Week 3 :dart:
 
 ## What did you do last week?
 
