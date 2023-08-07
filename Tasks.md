@@ -1,6 +1,9 @@
 # Tasks :hammer_and_wrench:
 ---------------------------------------------------------------------------------------------
 # SeekU :label:
+---------------------------------
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/8dc9fc23-9394-4101-82fd-faaf220de752)
+----------------------------------------------------------
 
 ## Team Members: :pushpin:
 * Juan Esteban Garcia Galvis
