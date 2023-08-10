@@ -58,11 +58,10 @@ In order to have a broader perspective of the impact that this application could
 
 
 ****
-# References
+# References :clipboard:
 ### Anna Fodorova (2004) Lost and found: The fear and thrill of loss, Psychodynamic Practice, 10:1, 107-118, DOI: [10.1080/14753630310001650294](https://doi.org/10.1080/14753630310001650294)
 
-# Moscow
-## Link
+# Moscow :wrench:
 ### The 12 selected requirements:
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/6dc1f7a6-1fa3-4a0d-9886-e56c4fecccf4)
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/6f167618-370d-406f-bcfc-2098a92ba239)
@@ -71,8 +70,13 @@ In order to have a broader perspective of the impact that this application could
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/13b5f68c-e20a-457f-b27f-b1304805f120)
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/25977334-9077-4b1b-bde8-0cad7d65a0ae)
 -------------------------------------------------------------------------------------
-### Full requirements list:
+### Full requirements list: :arrow_down:
 ----------------------------------------------------------------------------------------
 https://docs.google.com/spreadsheets/d/1qPrPEBsKtNUSGu9q8229FEHC-XWQRmn-/edit?usp=sharing&ouid=106478439039756498427&rtpof=true&sd=true
 -----------------------------------------------------------------------------------------
+# Domain Model :diamond_shape_with_a_dot_inside:
+
+![Domain Model](https://github.com/linaballesteros/integrating-project-I/assets/140737132/1166f78e-15dc-49a3-9384-3313d423543b)
+
+## Miro Link: https://miro.com/app/board/uXjVMwn2D04=/
 
