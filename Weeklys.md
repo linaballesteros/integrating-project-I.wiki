@@ -50,3 +50,4 @@
 
 ### As a Team:
 - Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
+- Made the High Level Diagram of our project.
