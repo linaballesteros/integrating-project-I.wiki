@@ -79,4 +79,9 @@ https://docs.google.com/spreadsheets/d/1qPrPEBsKtNUSGu9q8229FEHC-XWQRmn-/edit?us
 ![Domain Model](https://github.com/linaballesteros/integrating-project-I/assets/140737132/1166f78e-15dc-49a3-9384-3313d423543b)
 
 ## Miro Link: https://miro.com/app/board/uXjVMwn2D04=/
+-------------------------------------
+# High Level Diagram :package:
+![High Level Design](https://github.com/linaballesteros/integrating-project-I/assets/140737132/a1ca84a5-f805-4c08-994c-0b391915479d)
+## Miro Link: https://miro.com/welcomeonboard/Zm1pUHpsc3NIV2xDdW55Rm9jbjRzM2V5NGdReWNuaFdLdjBSMkY5UVJMQ0xZam9WT2lCeDlKaGVBMlMyVDFXZ3wzNDU4NzY0NTYxMzY0ODI2NzE2fDI=?share_link_id=947644208220
+
 
