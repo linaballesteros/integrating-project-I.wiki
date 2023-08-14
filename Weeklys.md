@@ -41,7 +41,7 @@ I collaborated with deliverable 1 (1.3.3, 1.3.4, 1.4, 2)
 
 ## What are you going to do this week? 
 ### David Grisales
-End up some deliverable 1 points (3 and 3.1).
+Complete my deliverable 1 part (3 and 3.1).
 ### Juan Esteban García
 ### Lina Sofía Ballesteros
 
