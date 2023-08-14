@@ -33,13 +33,15 @@
 
 ## What did you do last week?
 
-### David Grisales
+### David Grisales:
+I collaborated with deliverable 1 (1.3.3, 1.3.4, 1.4, 2)
 ### Juan Esteban García
 ### Lina Sofía Ballesteros
 
 
 ## What are you going to do this week? 
 ### David Grisales
+End up some deliverable 1 points (3 and 3.1).
 ### Juan Esteban García
 ### Lina Sofía Ballesteros
 
