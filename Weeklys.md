@@ -56,8 +56,8 @@ Create the high-level diagram with my team, organize some of the functionalities
 Some obstacles may be the distribution of time, taking into account that the following weeks will be busier, the coordination with the team for meetings and the agreement in the development and functionalities of the web platform as a team.
 
 ### As a Team:
-- Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
-- Made the High Level Diagram of our project.
+- Distribution of tasks, verification of requirements, review of the academic material of the project
+- Made Domain Model
 
 ---------------------------------
 
