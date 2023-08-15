@@ -1,54 +1,90 @@
 # Week 2 :dart:
-## What did you do last week?
+## What did you do last week? :speech_balloon:
 
 * Formed our group
 * Defined our project idea
 
-## What are you going to do this week? 
+## What are you going to do this week? :speech_balloon:
 * Product Vision Board
 * Information Gathering
 * Visioning
 * Wrote 20 requirements using Moscow Technique
 
-## Are there any obstacles in the way?
+## Are there any obstacles in the way? :speech_balloon:
 * Losing our first class caused us to have less time to do the activities
 
 ------------------------------------
 # Week 3 :dart:
 
-## What did you do last week?
+## What did you do last week? :speech_balloon:
 
 * Selected the 12 most important requirements of our project
 * Set up our project repository and wiki
 
-## What are you going to do this week? 
+## What are you going to do this week? :speech_balloon:
 * Review First Delivery
 * Do Domain Model
 
-### Are there any obstacles in the way?
+### Are there any obstacles in the way? :speech_balloon:
 * The differences in the team members' schedules for meetings
 
 ------------------------------------
 # Week 4 :dart:
 
-## What did you do last week?
+## What did you do last week? :speech_balloon:
 
 ### David Grisales:
 I collaborated with deliverable 1 (1.3.3, 1.3.4, 1.4, 2)
 ### Juan Esteban García
+
 ### Lina Sofía Ballesteros
+Last week I advanced certain points of delivery 1, coordinated the group in terms of activities to be done and meetings, organized the domain model with my team, and organized the requirements within the project backlog according to their prioritization.
 
 
-## What are you going to do this week? 
+## What are you going to do this week? :speech_balloon:
 ### David Grisales
 Complete my deliverable 1 part (3 and 3.1).
 ### Juan Esteban García
-### Lina Sofía Ballesteros
 
-## Are there any obstacles in the way?
+### Lina Sofía Ballesteros
+Create the high-level diagram with my team, organize some of the functionalities of the demo for support, prepare the details of the presentation, continue working on delivery 1.
+
+## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales
 ### Juan Esteban García
 ### Lina Sofía Ballesteros
+Some obstacles may be the distribution of time, taking into account that the following weeks will be busier, the coordination with the team for meetings and the agreement in the development and functionalities of the web platform as a team.
+
+### As a Team:
+- Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
+- Made the High Level Diagram of our project.
+
+---------------------------------
+
+# Week 5 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+Last week I was in charge of reviewing the details of delivery 1, reviewing some tools that we will use for the project and creating the respective demo, organizing the suggested tasks such as assignment of the first tasks or requirements within the backlog with the team members.
+
+
+## What are you going to do this week? :speech_balloon:
+### David Grisales
+Complete my deliverable 1 part (3 and 3.1).
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+Review upcoming goals and activities after release 1, complete release 1 on points such as video making, organize certain details on the project wiki as release 1, complete demo details.
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales
+### Juan Esteban García
+### Lina Sofía Ballesteros
+It can be an obstacle not having certain knowledge when developing delivery 1 and the demo.
 
 ### As a Team:
 - Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
