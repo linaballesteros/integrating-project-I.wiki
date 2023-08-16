@@ -174,10 +174,8 @@ The Lost and Found Objects Management System encompasses a range of major system
 [EI02]When the system is showing the information, it shall show it using complete rows because that will let people verify the complete information about the object.
 [EI03] When an user wants to search for an object, the web-page should show the searching bar on the top of the screen because Google Chrome and Safari Desktop, because the most used browsers approach this system (until 2023), then people will be more used to this habit than for others positions of the searching bar. 
 **3.1.2 Database:
-[EI04] The system shall store the information of the users and objects information (stored and claimed) into a database using firebase.
+[EI04] The system shall store the information of the users and objects information (stored and claimed) into a database using Firebase.
 **3.1.3 E-mail verification:
-[EI05] After the registration of an user, the system should send an email verification to avoid people external to EAFIT look for object in order to steal them.
-**3.1.4 EAFIT verification:
-[EI06] After registering an user with no EAFIT e-mail, the system should verify the user is registered in guests database using the person’s ID from EAFIT vigilance database to verify the person is in EAFIT. 
-**3.1.5 Object uploading system:
-[EI07] When a security worker wants to register a new object in the platform, the system shall show the forms questions to security worker towards the selected phone to create content in the platform to keep a control of the information in the platform. 
+[EI05] After the registration of a user, the system should send an email verification to avoid people external to EAFIT looking for object to steal them.
+**3.1.4 Object uploading system:
+[EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
