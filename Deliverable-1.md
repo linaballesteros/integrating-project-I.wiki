@@ -168,3 +168,16 @@ The Lost and Found Objects Management System encompasses a range of major system
 •	Time wasting: when a person goes to lost objects has to search for between all the lost objects in the room selected to store the objects. That is a waste of time because they are betting the object was taken to the Lost and Found office.	
 •	Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
 •	Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
+### 3. Requirements
+**3.1.1 User Interface:
+[EI01] The system shall show the forms of claim requests towards front-end development allowing user use the platform similarly to Google forms (2022 format).
+[EI02]When the system is showing the information, it shall show it using complete rows because that will let people verify the complete information about the object.
+[EI03] When an user wants to search for an object, the web-page should show the searching bar on the top of the screen because Google Chrome and Safari Desktop, because the most used browsers approach this system (until 2023), then people will be more used to this habit than for others positions of the searching bar. 
+**3.1.2 Database:
+[EI04] The system shall store the information of the users and objects information (stored and claimed) into a database using firebase.
+**3.1.3 E-mail verification:
+[EI05] After the registration of an user, the system should send an email verification to avoid people external to EAFIT look for object in order to steal them.
+**3.1.4 EAFIT verification:
+[EI06] After registering an user with no EAFIT e-mail, the system should verify the user is registered in guests database using the person’s ID from EAFIT vigilance database to verify the person is in EAFIT. 
+**3.1.5 Object uploading system:
+[EI07] When a security worker wants to register a new object in the platform, the system shall show the forms questions to security worker towards the selected phone to create content in the platform to keep a control of the information in the platform. 
