@@ -81,7 +81,8 @@ Complete my deliverable 1 part (3 and 3.1).
 Review upcoming goals and activities after release 1, complete release 1 on points such as video making, organize certain details on the project wiki as release 1, complete demo details.
 
 ## Are there any obstacles in the way? :speech_balloon:
-### David Grisales
+### David Grisales:
+It could be an obstacle the lack of experience to fulfill some points of the deliverable 1.
 ### Juan Esteban García
 ### Lina Sofía Ballesteros
 It can be an obstacle not having certain knowledge when developing delivery 1 and the demo.
