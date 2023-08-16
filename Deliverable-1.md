@@ -86,30 +86,45 @@ The Lost and Found Objects Management System will be designed to adapt seamlessl
 
 ### 1.3.2. Product Functions
 
+**System Capabilities:**
+
 The Lost and Found Objects Management System encompasses a range of major system capabilities that address the needs of both users and the university's security department. These functions are designed to streamline the process of reporting lost items, initiating claim requests, and facilitating efficient communication between users and the security department. The system's functions are subject to certain conditions and constraints that ensure optimal performance and adherence to privacy and security standards.
  
-1. Lost Item Reporting: The security department can submit detailed reports about items they have lost, providing limited information of the item. The system enables users to quickly and accurately document lost items to initiate the recovery process.
+**1. Lost Item Reporting:** The security department can submit detailed reports about items they have lost, providing limited information of the item. The system enables users to quickly and accurately document lost items to initiate the recovery process.
  
-2. Claim Request Initiation: For items that could match to owner’s lost items, users can initiate claim requests through the system. They provide details about the found item, which are then verified by the security department to facilitate the successful return of lost belongings. These details will be handled through security questions that the user must answer in order to claim their object.
-3. Security Department Interaction: The security department has administrative access to manage lost data, verify claim requests, and coordinate the reunification of lost items with their owners. The system's interface empowers security personnel to efficiently process claims and communicate with users.
-4. History of Retrieved Items: Users have the ability to view a history of items that have been successfully retrieved through the system. This feature allows users to track the outcomes of their reported lost items and gain insights into the system's effectiveness.
-5. Claim Complaints: In cases where users believe that their claimed item has been wrongly assigned to someone else, they can initiate claim complaints. This functionality prompts the security department to review the situation and make necessary adjustments to ensure accurate reunification.
-4. Real-time Updates: Through the use of web sockets and notifications, users receive real-time updates on the status of their lost item reports and claim requests. This ensures timely communication and transparency throughout the process.
-6. Statistical reports: This tool empowers security personnel to generate comprehensive statistical reports, offering valuable insights into lost items across campus:
-·        Lost Item Hotspots: Statistical reports highlight specific locations on campus where users most frequently report lost items. This data aids in allocating resources and organizing awareness campaigns in high-traffic areas.
-·        Item Category Trends: The system generates reports on the types of items commonly reported as lost. This information allows the security department to focus awareness efforts on frequently lost categories.
-·        Awareness Campaigns: Administrators can leverage statistical insights to create targeted awareness campaigns, educating the university community about the importance of responsible item handling and reporting.
-7. User Authentication and Login: Users can securely create accounts and log in to the system. User authentication ensures that only authorized individuals can access the system's functionalities. This feature safeguards user data and interactions.
+**2. Claim Request Initiation:** For items that could match to owner’s lost items, users can initiate claim requests through the system. They provide details about the found item, which are then verified by the security department to facilitate the successful return of lost belongings. These details will be handled through security questions that the user must answer in order to claim their object.
+
+**3. Security Department Interaction:** The security department has administrative access to manage lost data, verify claim requests, and coordinate the reunification of lost items with their owners. The system's interface empowers security personnel to efficiently process claims and communicate with users.
+
+**4. History of Retrieved Items:** Users have the ability to view a history of items that have been successfully retrieved through the system. This feature allows users to track the outcomes of their reported lost items and gain insights into the system's effectiveness.
+
+**5. Claim Complaints:** In cases where users believe that their claimed item has been wrongly assigned to someone else, they can initiate claim complaints. This functionality prompts the security department to review the situation and make necessary adjustments to ensure accurate reunification.
+
+**4. Real-time Updates:** Through the use of web sockets and notifications, users receive real-time updates on the status of their lost item reports and claim requests. This ensures timely communication and transparency throughout the process.
+
+**6. Statistical reports:** This tool empowers security personnel to generate comprehensive statistical reports, offering valuable insights into lost items across campus:
+
+- _Lost Item Hotspots:_ Statistical reports highlight specific locations on campus where users most frequently report lost items. This data aids in allocating resources and organizing awareness campaigns in high-traffic areas.
+
+- _Item Category Trends:_ The system generates reports on the types of items commonly reported as lost. This information allows the security department to focus awareness efforts on frequently lost categories.
+
+- _Awareness Campaigns:_ Administrators can leverage statistical insights to create targeted awareness campaigns, educating the university community about the importance of responsible item handling and reporting.
+
+**7. User Authentication and Login:** Users can securely create accounts and log in to the system. User authentication ensures that only authorized individuals can access the system's functionalities. This feature safeguards user data and interactions.
  
-Conditions and Constraints:
+**Conditions and Constraints:**
  
-1. Privacy Protection: User privacy is paramount. The system enforces strict data protection measures, allowing access to sensitive information only to authorized individuals. User information is handled in accordance with relevant privacy regulations.
+**1. Privacy Protection:** User privacy is paramount. The system enforces strict data protection measures, allowing access to sensitive information only to authorized individuals. User information is handled in accordance with relevant privacy regulations.
  
-2. Data Accuracy: The system relies on accurate data entry by both users reporting lost items and the security department posting lost data. Ensuring data accuracy is crucial for successful reunification of lost items.
-3. Resource Availability: System performance depends on the availability of resources, including server capacity and network connectivity, as well as availability of the security department. Adequate resources are allocated to maintain efficient operations.
-4. Security Measures: The system employs security protocols to prevent unauthorized access, data breaches, and fraudulent claims. Multi-factor authentication and encryption are used to safeguard user data.
-5. Scalability: The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
-6. Browser Compatibility: User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
+**2. Data Accuracy:** The system relies on accurate data entry by both users reporting lost items and the security department posting lost data. Ensuring data accuracy is crucial for successful reunification of lost items.
+
+**3. Resource Availability:** System performance depends on the availability of resources, including server capacity and network connectivity, as well as availability of the security department. Adequate resources are allocated to maintain efficient operations.
+
+**4. Security Measures:** The system employs security protocols to prevent unauthorized access, data breaches, and fraudulent claims. Multi-factor authentication and encryption are used to safeguard user data.
+
+**5. Scalability:** The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
+
+**6. Browser Compatibility:** User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
 
 
 
