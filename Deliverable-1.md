@@ -24,7 +24,7 @@
 # 1. Introduction
 
 ## 1.1. Purpose
-The purpose of the software to be specified is to create a comprehensive and efficient lost and found objects management system for EAFIT university. The software is being developed to address the significant issue of lost and found items in the university campus. Its primary objective is to provide a user-friendly platform where students, faculty, staff, and visitors can claim found items facilitating the timely and successful reunification of lost possessions with their rightful owners. The software aims to streamline the process of reporting and managing lost and found items, reduce the stress and inconvenience caused by lost belongings, and promote a culture of responsibility and care within the university community. Additionally, the software seeks to leverage data analytics to gain insights into lost and found patterns, optimize resource allocation, and continuously improve the platform's effectiveness and user experience.
+The purpose of the software to be specified is to create a comprehensive and efficient lost and found objects management system for EAFIT University. The software is being developed to address the significant issue of lost and found items on the university campus. Its primary objective is to provide a user-friendly platform where students, faculty, staff, and visitors can claim found items facilitating the timely and successful reunification of lost possessions with their rightful owners. The software aims to streamline the process of reporting and managing lost and found items, reduce the stress and inconvenience caused by lost belongings, and promote a culture of responsibility and care within the university community. Additionally, the software seeks to leverage data analytics to gain insights into lost and found patterns, optimize resource allocation, and continuously improve the platform's effectiveness and user experience.
 ## 1.2. Scope
 
 The product to be produced is a Lost and Found Objects System for EAFIT University called SeekU. The Lost and Found Objects Management System will consist of two main components:
@@ -35,7 +35,7 @@ The product to be produced is a Lost and Found Objects System for EAFIT Universi
  
 Users who find objects matching the published lost items can use the system to submit claim requests. They will provide details about the found item, including a description, date and the location of loss, and any relevant identifying features, taking into account that this information is expected to be provided through a form with security questions that the user must complete.
 
-The Lost Item Claim System will facilitate the communication between the claimant and the university's security department, streamlining the process of verifying the claim request and coordinating the retrieval of the claimed item.
+The Lost Item Claim System will facilitate communication between the claimant and the university's security department, streamlining the process of verifying the claim request and coordinating the retrieval of the claimed item.
 
 Upon receiving a claim request, the security department will carefully examine the provided information and cross-check it with the details of the corresponding lost item posting. If the information aligns, the security department will proceed with the necessary steps to reunite the lost item with its rightful owner. For this, the user must go to the lost and found site and show their claim request to continue with the process.
 
@@ -128,7 +128,43 @@ The Lost and Found Objects Management System encompasses a range of major system
 **5. Scalability:** The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
 
 **6. Browser Compatibility:** User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
+###1.3.3 User characteristics
+**1.	Basic Reading Skills: users need to know how to read because this will allow them to understand questions and instructions presented in the platform.
+**2.	Multi-Choice question proficiency: All the users need to have some experience fulfilling this type of form to upload and claim objects.
+**3.	Color recognition: users need to be able to accurately recognize colors, some conditions like color blindness could affect the interpretation of the information.
+**4.	Map-Reading Skills: users need to know how to interpret maps, in this case, EAFIT map to approach our automated statistical report, both cases, users and the security department of EAFIT.
+**5.	Affiliation with EAFIT University: users need to be EAFIT user with a valid email for accessing the platform.
+**6.	Languages: users must understand either Spanish or English because the platform is available in these both languages.
+**7.	Basic Numeracy Skills: security workers should have basic numeracy skills, including an understanding of number comparisons, data analysis diagrams, and percentages. This will allow them to understand the statistical report and improve the security in some parts of the campus.
 
+###1.3.4 Limitations
+**1. The platform must apply data protection and privacy regulations to ensure the safeness of user information.
 
+**2. The software must be optimized for both high-end and low-end computers and devices, using efficient programming practices and a non-SQL database. Database searches should be implemented using a database query language to ensure speediness.
 
+**3. The software should handle parallel operations, allowing several users to search for objects at the same time, also accommodating searches while security workers upload new objects.
 
+**4. The platform must record and store information about the person who claimed an object. This data will be used to locate people in case of a claim complaint.
+
+**5. Users should have the ability to change their passwords on the platform to provide control over their accounts.
+
+**6. The software should incorporate standard signal handshake protocols, such as XON-XOFF and ACK-NACK, to ensure reliable and error-free communication between different system components.
+
+**7. The platform should implement access controls to ensure that objects are not exposed to the general public. Only the objects related to a user's search and correctly answered claim requests should be visible to them.
+##1.4 Definitions
+**1. Admin: the developers of the platform and security supervisor.
+**2. Statistical Report: It is the data analysis report we will provide to the security department to know the places where people lose most objects.
+**3. Claim complaint: when a person realizes his/her object has been claimed for another person they can send a claim complaint to verify the real owner of the object.
+**4. Security user: the security users are the security guards that upload the lost object information.
+**5. History: a database where we can see the claimed objects and the person who claimed them, just the person who is verified as the owner of the object, and admins can see it.
+**6. User: a person who accesses to platform for asking for, searching for, and claiming their objects.
+**7. Object: things that are taken to the Objetos Perdidos department. Between the attributes, we can find a form (description). It is made to verify the owner of the object.
+**8. Lost and Found Objects (System): The web page we are developing.
+**9. Claim Request: When a person is verified as the owner of an object. He/ She can send a claim request to recover the object.
+##2. References
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140930095/1a8d3bb3-c9a8-4bcd-9197-b95216f07f1e)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140930095/7cf62bff-18ed-4b87-b2b0-f74a945aaa9b)
+
+•	Time wasting: when a person goes to lost objects has to search for between all the lost objects in the room selected to store the objects. That is a waste of time because they are betting the object was taken to the Lost and Found office.	
+•	Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
+•	Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
