@@ -1,1 +1,116 @@
-#Deliverable_1
+# Deliverable 1: Project definition and Software Requirements Specification
+## Content
+
+
+* <a href="#1.Introduction">1. Introduction</a>
+* <a href="#1.1.Purpose">1.1 Purpose</a>
+* <a href="#1.2.Scope">1.2 Scope</a> 
+* <a href="#1.3.ProductOverview">1.3 Product Overview</a>
+* <a href="#1.3.1.ProductPerspective">1.3.1 Product Perspective</a>
+* <a href="#1.3.2.ProductFunctions">1.3.2 Product Functions</a>
+* <a href="#1.3.3.UserCharacteristics">1.3.3 User Characteristics</a>
+* <a href="#1.4.Definitions">1.4 Definitions</a>
+* <a href="#2.References">2. References</a>
+* <a href="#3.SpecificRequirements">3. Specific Requirements</a>
+* <a href="#3.1.ExternalInterfaces">3.1 External Interfaces</a>
+* <a href="#3.2.Functions">3.2 Functions</a>
+* <a href="#3.3.UsabilityRequirements">3.3 Usability Requirements</a>
+* <a href="3.4.PerformanceRequirements">3.4 Performance Requirements</a>
+* <a href="3.5.LogicalDatabaseRequirements">3.5 Logical Database Requirements</a>
+* <a href="#3.6.DesignConstraints">3.6 Design Constraints</a>
+----------------------
+# 1. Introduction
+## 1.1. Purpose
+The purpose of the software to be specified is to create a comprehensive and efficient lost and found objects management system for EAFIT university. The software is being developed to address the significant issue of lost and found items in the university campus. Its primary objective is to provide a user-friendly platform where students, faculty, staff, and visitors can claim found items facilitating the timely and successful reunification of lost possessions with their rightful owners. The software aims to streamline the process of reporting and managing lost and found items, reduce the stress and inconvenience caused by lost belongings, and promote a culture of responsibility and care within the university community. Additionally, the software seeks to leverage data analytics to gain insights into lost and found patterns, optimize resource allocation, and continuously improve the platform's effectiveness and user experience.
+## 1.2. Scope
+
+The product to be produced is a Lost and Found Objects System for EAFIT University called SeekU. The Lost and Found Objects Management System will consist of two main components:
+ 
+* **Lost Objects Posting System:** This component will be used by the university's security department to post information about lost items. The security department will enter detailed descriptions of the lost objects, including item type, color, unique identifiers (if available), date and location of loss, and relevant contact information. The system will enable efficient data entry, organization, and retrieval of lost item records.
+ 
+* **Lost Item Claim System:** will be designed to enable users (students, faculty, staff, and visitors) to initiate claim requests if they believe a published object matches their lost item.
+ 
+Users who find objects matching the published lost items can use the system to submit claim requests. They will provide details about the found item, including a description, date and the location of loss, and any relevant identifying features, taking into account that this information is expected to be provided through a form with security questions that the user must complete.
+
+The Lost Item Claim System will facilitate the communication between the claimant and the university's security department, streamlining the process of verifying the claim request and coordinating the retrieval of the claimed item.
+
+Upon receiving a claim request, the security department will carefully examine the provided information and cross-check it with the details of the corresponding lost item posting. If the information aligns, the security department will proceed with the necessary steps to reunite the lost item with its rightful owner. For this, the user must go to the lost and found site and show their claim request to continue with the process.
+
+In cases where multiple claim requests are received for a single published lost item, the Lost Item Claim System will prioritize the earliest submission while ensuring thorough verification before confirming ownership.
+Additionally, the system will provide updates to claimants on the progress of their claim requests.
+
+Benefits: The Found Objects Reporting System will significantly improve the lost item retrieval process by facilitating swift and organized claim requests. It will foster a sense of trust and accountability within the university community, encouraging users to actively participate in reuniting lost belongings with their owners. Additionally, the system's transparency and efficiency will reduce the workload on the security department, allowing them to allocate resources more effectively. Complementing the above, it will provide greater comfort to the user by being able to search for lost objects from their mobile device without having to go to the physical site, wasting time and energy while the security department finds the record of their item.
+
+Objectives and Goals: The primary objective of the Found Objects Reporting System is to enhance the lost and found service at Universidad EAFIT by presenting an appealing proposal that combines technology and innovation to improve the existing lost and found system managed by the university's security department.
+
+The project goals are:
+* Present a useful and viable product that will be preserved over time
+* Contribute to the digitization of university processes and systems
+* Improve the efficiency and accuracy of the verification process for claim requests.
+* Transform communication between claimants and the security department to facilitate seamless coordination.
+* Provide a quality service made by students and for students 
+
+## 1.3 Product Overview
+### 1.3.1. Product Perspective
+_**a) System Interfaces:**_
+
+The Lost and Found Objects Management System will be connected to the management data of the EAFIT University campus (blocks, common areas, schedules, etc.). This includes integration with user authentication and authorization modules, allowing only authorized users (students, faculty, staff, security personnel) to access and interact with the lost and found platform. In other instances, the system will also be connected to a database interface, which will store the information of the users, lost objects, claim requests, among others.
+
+_**b) User Interfaces:**_
+
+The system will offer user-friendly web interfaces accessible via standard web browsers. Users will interact with intuitive forms to report lost items, initiate claim requests for found items, and view the status of their interactions, history of claimed objects, claim complaints and statistical reports, as well as account authentication, provision of personal data, filling in forms and security validation interfaces. The user interface will prioritize simplicity, efficient data entry, and clear communication of process steps.
+ 
+_**c) Hardware Interfaces:**_
+
+The Lost and Found Objects Management System will run on standard hardware infrastructure, including web servers and database servers. The system will be designed to ensure efficient utilization of hardware resources, minimizing latency and ensuring responsive user interactions. No hardware interfaces external to the pc will be used.
+ 
+_**d) Software Interfaces:**_
+
+The System will work with software interfaces such as Firebase, a database that offers different Google services and tools such as Analytics to obtain a unified view of user behavior in the application and website, in addition to generating statistical reports (taking note that you must work with data analysis for the project). For the backend part, since the project is web, Django will be used, which will allow us to host the server with Python, manage the logic of the program, interact with the database and process requests. In this same sense, HTML, CSS and JavaScript will be used in the frontend part (customer view) structuring the web content, design, visual elements and navigation. It will also follow some of the standard web protocols (HTTP/HTTPS) for communication between the user's device and the system's servers.
+ 
+_**e) Communications Interfaces:**_
+
+The Lost and Found Objects Management System will communicate over standard internet protocols, featuring a responsive design, ensuring that user interfaces are optimized for various screen sizes and devices. Whether accessed from a desktop computer, laptop, tablet, or smartphone, the system's interfaces will adapt seamlessly to provide an optimal user experience. The system will also support email notifications, sending updates to users about their lost item reports, claim requests, and interactions with the security department using APIs and frameworks that allow communication with the user and the administrator.
+ 
+_**f) Memory:**_
+
+The system's memory requirements will depend on factors such as the number of concurrent users, the size of the database, and the complexity of data handling. Adequate memory allocation will be ensured for efficient data processing, caching, and user interactions.
+
+_**g) Operations:**_
+
+The Lost and Found Objects Management System will prioritize efficient and optimal user interfaces within its functionalities. The security department will have administrative access to manage lost data and verify claim requests. Regular maintenance operations, including database backups and software updates, will be done to enhance the overall user experience. Design principles will be employed to ensure that users can easily accomplish their tasks with clarity and efficiency.
+
+_**h) Site Adaptation Requirements:**_
+
+The Lost and Found Objects Management System will be designed to adapt seamlessly to the university's lost and found collection system. It will be compatible with various devices and screen sizes, ensuring a consistent user experience across desktops, laptops, tablets, and smartphones. The system's interfaces will support localization to accommodate multiple languages as needed.
+
+### 1.3.2. Product Functions
+
+The Lost and Found Objects Management System encompasses a range of major system capabilities that address the needs of both users and the university's security department. These functions are designed to streamline the process of reporting lost items, initiating claim requests, and facilitating efficient communication between users and the security department. The system's functions are subject to certain conditions and constraints that ensure optimal performance and adherence to privacy and security standards.
+ 
+1. Lost Item Reporting: The security department can submit detailed reports about items they have lost, providing limited information of the item. The system enables users to quickly and accurately document lost items to initiate the recovery process.
+ 
+2. Claim Request Initiation: For items that could match to owner’s lost items, users can initiate claim requests through the system. They provide details about the found item, which are then verified by the security department to facilitate the successful return of lost belongings. These details will be handled through security questions that the user must answer in order to claim their object.
+3. Security Department Interaction: The security department has administrative access to manage lost data, verify claim requests, and coordinate the reunification of lost items with their owners. The system's interface empowers security personnel to efficiently process claims and communicate with users.
+4. History of Retrieved Items: Users have the ability to view a history of items that have been successfully retrieved through the system. This feature allows users to track the outcomes of their reported lost items and gain insights into the system's effectiveness.
+5. Claim Complaints: In cases where users believe that their claimed item has been wrongly assigned to someone else, they can initiate claim complaints. This functionality prompts the security department to review the situation and make necessary adjustments to ensure accurate reunification.
+4. Real-time Updates: Through the use of web sockets and notifications, users receive real-time updates on the status of their lost item reports and claim requests. This ensures timely communication and transparency throughout the process.
+6. Statistical reports: This tool empowers security personnel to generate comprehensive statistical reports, offering valuable insights into lost items across campus:
+·        Lost Item Hotspots: Statistical reports highlight specific locations on campus where users most frequently report lost items. This data aids in allocating resources and organizing awareness campaigns in high-traffic areas.
+·        Item Category Trends: The system generates reports on the types of items commonly reported as lost. This information allows the security department to focus awareness efforts on frequently lost categories.
+·        Awareness Campaigns: Administrators can leverage statistical insights to create targeted awareness campaigns, educating the university community about the importance of responsible item handling and reporting.
+7. User Authentication and Login: Users can securely create accounts and log in to the system. User authentication ensures that only authorized individuals can access the system's functionalities. This feature safeguards user data and interactions.
+ 
+Conditions and Constraints:
+ 
+1. Privacy Protection: User privacy is paramount. The system enforces strict data protection measures, allowing access to sensitive information only to authorized individuals. User information is handled in accordance with relevant privacy regulations.
+ 
+2. Data Accuracy: The system relies on accurate data entry by both users reporting lost items and the security department posting lost data. Ensuring data accuracy is crucial for successful reunification of lost items.
+3. Resource Availability: System performance depends on the availability of resources, including server capacity and network connectivity, as well as availability of the security department. Adequate resources are allocated to maintain efficient operations.
+4. Security Measures: The system employs security protocols to prevent unauthorized access, data breaches, and fraudulent claims. Multi-factor authentication and encryption are used to safeguard user data.
+5. Scalability: The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
+6. Browser Compatibility: User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
+
+
+
+
