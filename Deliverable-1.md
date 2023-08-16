@@ -1,25 +1,28 @@
 # Deliverable 1: Project definition and Software Requirements Specification
 ## Content
 
+* [1. Introduction](#1-introduction)
+* [1.1 Purpose](#11-purpose)
+* [1.2 Scope](#12-scope)
+* [1.3 Product Overview](#13-product-overview)
+  * [1.3.1 Product Perspective](#131-product-perspective)
+  * [1.3.2 Product Functions](#132-product-functions)
+  * [1.3.3 User Characteristics](#133-user-characteristics)
+* [1.4 Definitions](#14-definitions)
+* [2. References](#2-references)
+* [3. Specific Requirements](#3-specific-requirements)
+  * [3.1 External Interfaces](#31-external-interfaces)
+  * [3.2 Functions](#3-2-functions)
+  * [3.3 Usability Requirements](#33-usability-requirements)
+  * [3.4 Performance Requirements](#34-performance-requirements)
+  * [3.5 Logical Database Requirements](#35-logical-database-requirements)
+  * [3.6 Design Constraints](#36-design-constraints)
 
-* <a href="#1.Introduction">1. Introduction</a>
-* <a href="#1.1.Purpose">1.1 Purpose</a>
-* <a href="#1.2.Scope">1.2 Scope</a> 
-* <a href="#1.3.ProductOverview">1.3 Product Overview</a>
-* <a href="#1.3.1.ProductPerspective">1.3.1 Product Perspective</a>
-* <a href="#1.3.2.ProductFunctions">1.3.2 Product Functions</a>
-* <a href="#1.3.3.UserCharacteristics">1.3.3 User Characteristics</a>
-* <a href="#1.4.Definitions">1.4 Definitions</a>
-* <a href="#2.References">2. References</a>
-* <a href="#3.SpecificRequirements">3. Specific Requirements</a>
-* <a href="#3.1.ExternalInterfaces">3.1 External Interfaces</a>
-* <a href="#3.2.Functions">3.2 Functions</a>
-* <a href="#3.3.UsabilityRequirements">3.3 Usability Requirements</a>
-* <a href="3.4.PerformanceRequirements">3.4 Performance Requirements</a>
-* <a href="3.5.LogicalDatabaseRequirements">3.5 Logical Database Requirements</a>
-* <a href="#3.6.DesignConstraints">3.6 Design Constraints</a>
+
 ----------------------
+
 # 1. Introduction
+
 ## 1.1. Purpose
 The purpose of the software to be specified is to create a comprehensive and efficient lost and found objects management system for EAFIT university. The software is being developed to address the significant issue of lost and found items in the university campus. Its primary objective is to provide a user-friendly platform where students, faculty, staff, and visitors can claim found items facilitating the timely and successful reunification of lost possessions with their rightful owners. The software aims to streamline the process of reporting and managing lost and found items, reduce the stress and inconvenience caused by lost belongings, and promote a culture of responsibility and care within the university community. Additionally, the software seeks to leverage data analytics to gain insights into lost and found patterns, optimize resource allocation, and continuously improve the platform's effectiveness and user experience.
 ## 1.2. Scope
