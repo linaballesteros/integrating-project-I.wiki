@@ -68,6 +68,8 @@ Some obstacles may be the distribution of time, taking into account that the fol
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
+I completed the point 3.1 of deliverable 1.
+I added details to my part of deliverable 1.
 ### Juan Esteban García
 Organizing the demo for the presentation.
 ### Lina Sofía Ballesteros
@@ -76,7 +78,7 @@ Last week I was in charge of reviewing the details of delivery 1, reviewing some
 
 ## What are you going to do this week? :speech_balloon:
 ### David Grisales
-Complete my deliverable 1 part (3 and 3.1).
+Start developing forms for claim request.
 ### Juan Esteban García
 
 ### Lina Sofía Ballesteros
