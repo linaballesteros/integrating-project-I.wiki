@@ -206,7 +206,7 @@ The Lost and Found Objects Management System encompasses a range of major system
 | [RP005]   | Data Synchronization Requirement         | When a lost object's status or availability changes in real time, the system must synchronize this information across all user interfaces and devices within 10 seconds. This ensures that users receive accurate and up-to-date information. |
 
 
-### 3.5 Logicas Database Requirements
+### 3.5 Logical Database Requirements
 _**a) Types of Information Used by Various Functions:**_
 
 * Lost Object Information: The database must store details such as object name, description, category, image, location where found, and date/time of submission. This information is used by users to search for lost objects.
@@ -254,18 +254,18 @@ _**f) Data Retention Requirements:**_
 
 ### 3.6 Design constraints
 
-| Código    | Restricción                               | Definición                                                                                                                                                                     |
+| Code      | Constraint                               | Definition                                                                                                                                                                     |
 | --------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [DC001]   | Tecnología del Stack: Python, Django, Firebase | El sistema debe ser desarrollado utilizando la pila de tecnología de Python, Django y Firebase, como se especifica. No se permiten otros lenguajes de programación o marcos para el desarrollo principal de la aplicación. |
-| [DC002]   | Integración con Sistemas Heredados        | El sistema incorporará un sistema de autenticación de usuarios existente utilizado por la universidad, garantizando una integración perfecta y una experiencia de inicio de sesión unificada para los usuarios. El diseño debe acomodar este proceso de autenticación heredado. |
-| [DC003]   | Cumplimiento de Seguridad de Datos y Privacidad | El diseño del sistema debe cumplir con las regulaciones de seguridad de datos y privacidad, como el GDPR o cualquier ley local de protección de datos, para garantizar la protección de la información y los datos de los usuarios. |
-| [DC004]   | Estándares de Accesibilidad Web           | El diseño y la interfaz de usuario del sistema deben cumplir con las Pautas de Accesibilidad al Contenido Web (WCAG) 2.0 AA o superior para garantizar la accesibilidad para usuarios con discapacidades. |
-| [DC005]   | Consistencia de la Experiencia del Usuario | El diseño del sistema debe mantener una experiencia visual y de navegación coherente en diferentes secciones de la aplicación, asegurando una interfaz coherente y fácil de usar. |
-| [DC006]   | Restricción de Alojamiento en la Nube     | El sistema debe alojarse en Firebase Hosting, aprovechando su infraestructura para la escalabilidad y confiabilidad. No se permiten plataformas de alojamiento alternativas. |
-| [DC007]   | Adaptabilidad Móvil                      | El diseño del sistema debe ser adaptable, adaptándose sin problemas a diferentes tamaños y orientaciones de pantalla, incluidos dispositivos móviles, tabletas y computadoras de escritorio. |
-| [DC008]   | Personalización de la Interfaz de Usuario | El diseño del sistema debe permitir a los usuarios personalizar la apariencia de la interfaz de usuario, incluidos los colores del tema y los tamaños de fuente, para mejorar la comodidad y las preferencias del usuario. |
-| [DC009]   | Integración de API Externa                | El sistema debe integrarse con la API del sistema de notificación existente de la universidad para enviar alertas y notificaciones a los usuarios sobre objetos encontrados, reclamaciones y actualizaciones del sistema. |
-| [DC010]   | Restricción de Estructura de la Base de Datos | El diseño del sistema debe seguir las pautas de estructura y esquema proporcionadas por Firebase, garantizando un almacenamiento y recuperación eficientes de datos. |
+| [DC001]   | Technology Stack Constraint              | The system must be developed using the technology stack of Python, Django, and Firebase, as specified. No other programming languages or frameworks are permitted for the core development of the application. |
+| [DC002]   | Integration with Legacy Systems          | The system shall incorporate an existing user authentication system used by the university, ensuring seamless integration and a unified login experience for users. The design must accommodate this legacy authentication process. |
+| [DC003]   | Data Security and Privacy Compliance     | The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data. |
+| [DC004]   | Web Accessibility Standards             | The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities. |
+| [DC005]   | User Experience Consistency             | The system's design must maintain a consistent visual and navigational experience across different sections of the application, ensuring a coherent and user-friendly interface. |
+| [DC006]   | Cloud Hosting Constraint                | The system must be hosted on Firebase hosting, leveraging its infrastructure for scalability and reliability. Alternative hosting platforms are not permissible. |
+| [DC007]   | Mobile Responsiveness                   | The system's design must be responsive, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops. |
+| [DC008]   | User Interface Customization            | The system design must allow users to customize the appearance of the user interface, including theme colors and font sizes, to enhance user comfort and preference. |
+| [DC009]   | External API Integration                | The system must integrate with the university's existing notification system API for sending alerts and notifications to users about found objects, claims, and system updates. |
+| [DC010]   | Database Structure Constraint          | The system design must follow the structure and schema guidelines provided by Firebase, ensuring efficient data storage and retrieval. |
 
 
 # 5 Project management
