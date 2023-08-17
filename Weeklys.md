@@ -36,6 +36,7 @@
 ### David Grisales:
 I collaborated with deliverable 1 (1.3.3, 1.3.4, 1.4, 2)
 ### Juan Esteban García
+This week advance with the project code to have the registration and login checks, also advance with deliverable 1. 
 
 ### Lina Sofía Ballesteros
 Last week I advanced certain points of delivery 1, coordinated the group in terms of activities to be done and meetings, organized the domain model with my team, and organized the requirements within the project backlog according to their prioritization.
@@ -45,7 +46,7 @@ Last week I advanced certain points of delivery 1, coordinated the group in term
 ### David Grisales
 Complete my deliverable 1 part (3 and 3.1).
 ### Juan Esteban García
-
+In this week I helped to create the different diagrams for the github wiki, also progress in implementing the templates to use for the web application.
 ### Lina Sofía Ballesteros
 Create the high-level diagram with my team, organize some of the functionalities of the demo for support, prepare the details of the presentation, continue working on delivery 1.
 
@@ -84,6 +85,7 @@ Review upcoming goals and activities after release 1, complete release 1 on poin
 ### David Grisales:
 It could be an obstacle the lack of experience to fulfill some points of the deliverable 1.
 ### Juan Esteban García
+It can be an obstacle not having certain knowledge when developing delivery 1 and the demo.
 ### Lina Sofía Ballesteros
 It can be an obstacle not having certain knowledge when developing delivery 1 and the demo.
 
