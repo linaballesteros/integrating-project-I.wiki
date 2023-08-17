@@ -206,7 +206,7 @@ The Lost and Found Objects Management System encompasses a range of major system
 
 ### 3.3 Usability Requirements
 
-| code | Requirement | Definition |
+| Code | Requirement | Definition |
 | ------------ | ------------ | ------------ |
 | [UR001]      | Effectiveness Requirement   | If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search. |
 | [UR002]   | Efficiency Requirement    | The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.    |
@@ -219,7 +219,7 @@ The Lost and Found Objects Management System encompasses a range of major system
 
 ### 3.4 Perfomance requirements
 
-| Código    | Requisito                                 | Definición                                                                                                                                                                     |
+| Code | Requirement | Definition                                                                                                                                                                     |
 | --------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [RP001]   | Simultaneous User Support Requirement     | The software system must be capable of supporting a minimum of 50 simultaneous users accessing the lost and found platform at any given time. This ensures that multiple users can interact with the system without experiencing significant delays. |
 | [RP002]   | Data Handling Requirement                | The software system should efficiently manage and handle lost object information, including item descriptions, images, and associated details. The system must be able to store and retrieve a minimum of 500 distinct lost object records without a noticeable decrease in response time. |
