@@ -170,7 +170,8 @@ The Lost and Found Objects Management System encompasses a range of major system
 •	Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
 -------------------
 # 3. Requirements
-**3.1.1 User Interface:
+##3.1 External Interfaces
+**User Interface:
 [EI01] The system shall show the forms of claim requests towards front-end development allowing user use the platform similarly to Google forms (2022 format).
 [EI02]When the system is showing the information, it shall show it using complete rows because that will let people verify the complete information about the object.
 [EI03] When an user wants to search for an object, the web-page should show the searching bar on the top of the screen because Google Chrome and Safari Desktop, because the most used browsers approach this system (until 2023), then people will be more used to this habit than for others positions of the searching bar. 
