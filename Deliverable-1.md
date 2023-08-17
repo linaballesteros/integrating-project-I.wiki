@@ -184,9 +184,10 @@ The Lost and Found Objects Management System encompasses a range of major system
 ## 3.1.4 Object uploading system:
 [EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
 
-### 3.2 functions
+### 3.2 Functions
 
-### 3.3 Usability requirements
+### 3.3 Usability Requirements
+
 | code | Requirement | Definition |
 | ------------ | ------------ | ------------ |
 | [UR001]      | Effectiveness Requirement   | If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search. |
