@@ -290,7 +290,10 @@ _**f) Data Retention Requirements:**_
 | [DC010]   | Database Structure Constraint          | The system design must follow the structure and schema guidelines provided by Firebase, ensuring efficient data storage and retrieval. |
 
 # 4. Video
+- Video Link: https://youtu.be/A4l1q70F9aE
 # 5. Project Management
+- See [Backlog](https://github.com/users/linaballesteros/projects/1)
+- See [Weeklys](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 ## Retrospective 
 
 _*What should we continue to do (best practices)?*_
