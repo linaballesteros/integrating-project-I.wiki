@@ -144,17 +144,17 @@ The Lost and Found Objects Management System encompasses a range of major system
 
 **3.** The software should handle parallel operations, allowing several users to search for objects at the same time, also accommodating searches while security workers upload new objects.
 
-**4. **The platform must record and store information about the person who claimed an object. This data will be used to locate people in case of a claim complaint.
+**4.** The platform must record and store information about the person who claimed an object. This data will be used to locate people in case of a claim complaint.
 
-**5. **Users should have the ability to change their passwords on the platform to provide control over their accounts.
+**5.** Users should have the ability to change their passwords on the platform to provide control over their accounts.
 
-**6. **The software should incorporate standard signal handshake protocols, such as XON-XOFF and ACK-NACK, to ensure reliable and error-free communication between different system components.
+**6.** The software should incorporate standard signal handshake protocols, such as XON-XOFF and ACK-NACK, to ensure reliable and error-free communication between different system components.
 
-**7. **The platform should implement access controls to ensure that objects are not exposed to the general public. Only the objects related to a user's search and correctly answered claim requests should be visible to them.
+**7.** The platform should implement access controls to ensure that objects are not exposed to the general public. Only the objects related to a user's search and correctly answered claim requests should be visible to them.
 ## 1.4 Definitions
 **1. Admin:** the developers of the platform and security supervisor.
 **2. Statistical Report:** It is the data analysis report we will provide to the security department to know the places where people lose most objects.
-**3. Claim complaint: **when a person realizes his/her object has been claimed for another person they can send a claim complaint to verify the real owner of the object.
+**3. Claim complaint:** when a person realizes his/her object has been claimed for another person they can send a claim complaint to verify the real owner of the object.
 **4. Security user:** the security users are the security guards that upload the lost object information.
 **5. History:** a database where we can see the claimed objects and the person who claimed them, just the person who is verified as the owner of the object, and admins can see it.
 **6. User:** a person who accesses to platform for asking for, searching for, and claiming their objects.
