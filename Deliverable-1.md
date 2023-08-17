@@ -181,35 +181,30 @@ The Lost and Found Objects Management System encompasses a range of major system
 ## 3.1.4 Object uploading system:
 [EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
 
-
+### 3.2 functions
 
 ### 3.3 Usability requirements
+| code | Requirement | Definition |
+| ------------ | ------------ | ------------ |
+| [UR001]      | Effectiveness Requirement   | If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search. |
+| [UR002]   | Efficiency Requirement    | The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.    |
+| [UR003]    |  Satisfaction Requirement  |  User satisfaction surveys should consistently yield a score of at least 4.0 out of 5 in terms of ease of use, clarity of provided information, and overall satisfaction with the experience of searching for and retrieving lost objects.  |
+| [UR004] |  Contextual Adaptability Requirement   |  The system should ensure optimal readability and usability across various screen sizes and resolutions, both on desktop and mobile devices, to accommodate different usage contexts.|
+| [UR005] |  Error Handling and Recovery Requirement  | The system shall provide clear and informative error messages whenever a user enters invalid search criteria or experiences connectivity issues. These error messages should guide users on how to correct the issue and continue using the system seamlessly. | 
+| [UR006]   | Response Time Requirement  |  The system shall respond to 90% of search queries and user actions, such as applying filters or viewing object details, within 2 seconds of user interaction to ensure a prompt and responsive user experience.  |
+|  [UR007]     |   Navigation and Orientation Requirement   |  The system shall offer a consistent and intuitive navigation structure that allows users to easily navigate back to previous screens or steps within the application. |
 
-[UR001]. Effectiveness Requirement: If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search.
-
-[UR002]. Efficiency Requirement: The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.
-
-[UR003]. Satisfaction Requirement: User satisfaction surveys should consistently yield a score of at least 4.0 out of 5 in terms of ease of use, clarity of provided information, and overall satisfaction with the experience of searching for and retrieving lost objects.
-
-[UR004]. Contextual Adaptability Requirement: The system should ensure optimal readability and usability across various screen sizes and resolutions, both on desktop and mobile devices, to accommodate different usage contexts.
-
-[UR005]. Error Handling and Recovery Requirement: The system shall provide clear and informative error messages whenever a user enters invalid search criteria or experiences connectivity issues. These error messages should guide users on how to correct the issue and continue using the system seamlessly.
-
-[UR006]. Response Time Requirement: The system shall respond to 90% of search queries and user actions, such as applying filters or viewing object details, within 2 seconds of user interaction to ensure a prompt and responsive user experience.
-
-[UR008]. Navigation and Orientation Requirement: The system shall offer a consistent and intuitive navigation structure that allows users to easily navigate back to previous screens or steps within the application.
 
 ### 3.4 Perfomance requirements
 
-[RP001]. Simultaneous User Support Requirement: The software system must be capable of supporting a minimum of 50 simultaneous users accessing the lost and found platform at any given time. This ensures that multiple users can interact with the system without experiencing significant delays.
+| Código    | Requisito                                 | Definición                                                                                                                                                                     |
+| --------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [RP001]   | Simultaneous User Support Requirement     | The software system must be capable of supporting a minimum of 50 simultaneous users accessing the lost and found platform at any given time. This ensures that multiple users can interact with the system without experiencing significant delays. |
+| [RP002]   | Data Handling Requirement                | The software system should efficiently manage and handle lost object information, including item descriptions, images, and associated details. The system must be able to store and retrieve a minimum of 500 distinct lost object records without a noticeable decrease in response time. |
+| [RP003]   | Transaction Processing Requirement       | The system must handle a minimum of 30 search queries, lost object claims, and updates per minute during regular usage periods. This ensures that users can perform their desired actions without encountering excessive delays. |
+| [RP004]   | Peak User Load Requirement               | The system should be designed to accommodate peak usage scenarios, such as the start and end of academic terms or events. It must handle a 30% increase in simultaneous users compared to typical usage patterns. |
+| [RP005]   | Data Synchronization Requirement         | When a lost object's status or availability changes in real time, the system must synchronize this information across all user interfaces and devices within 10 seconds. This ensures that users receive accurate and up-to-date information. |
 
-[RP002]. Data Handling Requirement: The software system should efficiently manage and handle lost object information, including item descriptions, images, and associated details. The system must be able to store and retrieve a minimum of 500 distinct lost object records without a noticeable decrease in response time.
-
-[RP003]. Transaction Processing Requirement: The system must handle a minimum of 30 search queries, lost object claims, and updates per minute during regular usage periods. This ensures that users can perform their desired actions without encountering excessive delays.
-
-[RP004]. Peak User Load Requirement: The system should be designed to accommodate peak usage scenarios, such as the start and end of academic terms or events. It must handle a 30% increase in simultaneous users compared to typical usage patterns.
-
-[RP005]. Data Synchronization Requirement: When a lost object's status or availability changes in real time, the system must synchronize this information across all user interfaces and devices within 10 seconds. This ensures that users receive accurate and up-to-date information.
 
 ### 3.5 Logicas Database Requirements
 _**a) Types of Information Used by Various Functions:**_
@@ -259,22 +254,19 @@ _**f) Data Retention Requirements:**_
 
 ### 3.6 Design constraints
 
-[DC001]. Technology Stack Constraint: The system must be developed using the technology stack of Python, Django, and Firebase, as specified. No other programming languages or frameworks are permitted for the core development of the application.
+| Código    | Restricción                               | Definición                                                                                                                                                                     |
+| --------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [DC001]   | Tecnología del Stack: Python, Django, Firebase | El sistema debe ser desarrollado utilizando la pila de tecnología de Python, Django y Firebase, como se especifica. No se permiten otros lenguajes de programación o marcos para el desarrollo principal de la aplicación. |
+| [DC002]   | Integración con Sistemas Heredados        | El sistema incorporará un sistema de autenticación de usuarios existente utilizado por la universidad, garantizando una integración perfecta y una experiencia de inicio de sesión unificada para los usuarios. El diseño debe acomodar este proceso de autenticación heredado. |
+| [DC003]   | Cumplimiento de Seguridad de Datos y Privacidad | El diseño del sistema debe cumplir con las regulaciones de seguridad de datos y privacidad, como el GDPR o cualquier ley local de protección de datos, para garantizar la protección de la información y los datos de los usuarios. |
+| [DC004]   | Estándares de Accesibilidad Web           | El diseño y la interfaz de usuario del sistema deben cumplir con las Pautas de Accesibilidad al Contenido Web (WCAG) 2.0 AA o superior para garantizar la accesibilidad para usuarios con discapacidades. |
+| [DC005]   | Consistencia de la Experiencia del Usuario | El diseño del sistema debe mantener una experiencia visual y de navegación coherente en diferentes secciones de la aplicación, asegurando una interfaz coherente y fácil de usar. |
+| [DC006]   | Restricción de Alojamiento en la Nube     | El sistema debe alojarse en Firebase Hosting, aprovechando su infraestructura para la escalabilidad y confiabilidad. No se permiten plataformas de alojamiento alternativas. |
+| [DC007]   | Adaptabilidad Móvil                      | El diseño del sistema debe ser adaptable, adaptándose sin problemas a diferentes tamaños y orientaciones de pantalla, incluidos dispositivos móviles, tabletas y computadoras de escritorio. |
+| [DC008]   | Personalización de la Interfaz de Usuario | El diseño del sistema debe permitir a los usuarios personalizar la apariencia de la interfaz de usuario, incluidos los colores del tema y los tamaños de fuente, para mejorar la comodidad y las preferencias del usuario. |
+| [DC009]   | Integración de API Externa                | El sistema debe integrarse con la API del sistema de notificación existente de la universidad para enviar alertas y notificaciones a los usuarios sobre objetos encontrados, reclamaciones y actualizaciones del sistema. |
+| [DC010]   | Restricción de Estructura de la Base de Datos | El diseño del sistema debe seguir las pautas de estructura y esquema proporcionadas por Firebase, garantizando un almacenamiento y recuperación eficientes de datos. |
 
-[DC002]. Integration with Legacy Systems: The system shall incorporate an existing user authentication system used by the university, ensuring seamless integration and a unified login experience for users. The design must accommodate this legacy authentication process.
 
-[DC003]. Data Security and Privacy Compliance: The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data.
+# 5 Project management
 
-[DC004]. Web Accessibility Standards: The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities.
-
-[DC005]. User Experience Consistency: The system's design must maintain a consistent visual and navigational experience across different sections of the application, ensuring a coherent and user-friendly interface.
-
-[DC006]. Cloud Hosting Constraint: The system must be hosted on Firebase hosting, leveraging its infrastructure for scalability and reliability. Alternative hosting platforms are not permissible.
-
-[DC007]. Mobile Responsiveness: The system's design must be responsive, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops.
-
-[DC008]. User Interface Customization: The system design must allow users to customize the appearance of the user interface, including theme colors and font sizes, to enhance user comfort and preference.
-
-[DC009]. External API Integration: The system must integrate with the university's existing notification system API for sending alerts and notifications to users about found objects, claims, and system updates.
-
-[DC010]. Database Structure Constraint: The system design must follow the structure and schema guidelines provided by Firebase, ensuring efficient data storage and retrieval.
