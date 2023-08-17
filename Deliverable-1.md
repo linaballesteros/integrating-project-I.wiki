@@ -293,3 +293,38 @@ _**f) Data Retention Requirements:**_
 # 5. Project Management
 ## Retrospective 
 
+_*What should we continue to do (best practices)?*_
+
+* Regular Communication: We should continue our practice of having regular communication through weekly meetings. Sharing updates, progress, and challenges helps us stay aligned and informed about each other's contributions.
+
+* Documentation: Our commitment to documenting our project requirements, code, and decisions has been beneficial. This practice should be continued to ensure clarity and knowledge transfer within the team.
+
+* Version Control: Our use of GitHub for version control has been effective. We should continue to rigorously track changes and use branches to manage development tasks.
+
+* Collaborative Problem-Solving: The way we collaborate to overcome challenges and bottlenecks has been productive. This collaborative problem-solving approach should be maintained to leverage our collective skills.
+
+* User-Centered Design: Our focus on user experience and design consistency has been valuable. We should continue to prioritize creating an intuitive and visually appealing interface for our users.
+
+_*What should we start doing (process improvements)?*_
+
+* Code Reviews: We should start implementing regular code reviews within the team. This will help ensure code quality, identify potential issues early, and share knowledge among team members.
+
+* Automated Testing: Introducing automated testing into our workflow will enhance code reliability and reduce the risk of introducing bugs during development.
+
+* Task Tracking: We should start using a project management tool to track tasks, assign responsibilities, and monitor progress. This will provide a clearer overview of our project's status.
+
+* Early Integration: We should begin integrating our individual components early in the development process to identify integration issues sooner and facilitate smoother collaboration.
+
+* External Dependencies Management: We should establish a process for managing external dependencies, including regular updates and handling any issues that may arise from these dependencies.
+
+_*What should we stop doing (process problems and bottlenecks)?*_
+
+* Overlooking Database Performance: We need to stop overlooking potential performance issues in our database queries. We should proactively optimize queries to ensure efficient data retrieval and processing.
+
+* Inadequate Task Breakdown: We should stop inadequately breaking down tasks, which has led to confusion and inefficiencies. We need to improve task granularity for better task distribution and tracking.
+
+* Assuming Knowledge: We should stop assuming that everyone is familiar with certain concepts or technologies. Instead, we should openly discuss and share knowledge to ensure a shared understanding.
+
+* Delayed Issue Resolution: We should stop allowing issues or obstacles to persist without timely resolution. Promptly addressing challenges will help us maintain a smooth development process.
+
+* Inconsistent Code Styling: We need to stop inconsistencies in code styling and adhere to a unified coding standard. Consistent code styling improves code readability and maintainability.
