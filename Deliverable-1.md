@@ -168,7 +168,8 @@ The Lost and Found Objects Management System encompasses a range of major system
 •	Time wasting: when a person goes to lost objects has to search for between all the lost objects in the room selected to store the objects. That is a waste of time because they are betting the object was taken to the Lost and Found office.	
 •	Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
 •	Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
-### 3. Requirements
+-------------------
+# 3. Requirements
 **3.1.1 User Interface:
 [EI01] The system shall show the forms of claim requests towards front-end development allowing user use the platform similarly to Google forms (2022 format).
 [EI02]When the system is showing the information, it shall show it using complete rows because that will let people verify the complete information about the object.
@@ -179,3 +180,18 @@ The Lost and Found Objects Management System encompasses a range of major system
 [EI05] After the registration of a user, the system should send an email verification to avoid people external to EAFIT looking for object to steal them.
 **3.1.4 Object uploading system:
 [EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
+
+
+
+**3.3 Usability requirements
+[UR022]. Effectiveness Requirement: If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search.
+[UR023]. Efficiency Requirement: The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.
+[UR024]. Satisfaction Requirement: User satisfaction surveys should consistently yield a score of at least 4.0 out of 5 in terms of ease of use, clarity of provided information, and overall satisfaction with the experience of searching for and retrieving lost objects.
+
+[UR025]. Contextual Adaptability Requirement: The system should ensure optimal readability and usability across various screen sizes and resolutions, both on desktop and mobile devices, to accommodate different usage contexts.
+
+[UR026]. Error Handling and Recovery Requirement: The system shall provide clear and informative error messages whenever a user enters invalid search criteria or experiences connectivity issues. These error messages should guide users on how to correct the issue and continue using the system seamlessly.
+
+[UR027]. Response Time Requirement: The system shall respond to 90% of search queries and user actions, such as applying filters or viewing object details, within 2 seconds of user interaction to ensure a prompt and responsive user experience.
+
+[UR028]. Navigation and Orientation Requirement: The system shall offer a consistent and intuitive navigation structure that allows users to easily navigate back to previous screens or steps within the application. This design approach aims to reduce the risk of user disorientation during the search for lost objects.
