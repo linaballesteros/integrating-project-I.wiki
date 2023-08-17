@@ -128,71 +128,153 @@ The Lost and Found Objects Management System encompasses a range of major system
 **5. Scalability:** The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
 
 **6. Browser Compatibility:** User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
-### 1.3.3 User Characteristics:
-_**1. Basic Reading Skills:**_ users need to know how to read because this will allow them to understand questions and instructions presented in the platform.
-_**2. Multi-Choice question proficiency:**_ All the users need to have some experience fulfilling this type of form to upload and claim objects.
-_**3. Color recognition:**_ users need to be able to accurately recognize colors, some conditions like color blindness could affect the interpretation of the information.
-_**4. Map-Reading Skills:**_ users need to know how to interpret maps, in this case, EAFIT map to approach our automated statistical report, both cases, users and the security department of EAFIT.
-_**5. Affiliation with EAFIT University:**_ users need to be EAFIT user with a valid email for accessing the platform.
-_**6. Languages:**_ users must understand either Spanish or English because the platform is available in these both languages.
-_**7. Basic Numeracy Skills:**_ security workers should have basic numeracy skills, including an understanding of number comparisons, data analysis diagrams, and percentages. This will allow them to understand the statistical report and improve the security in some parts of the campus.
+###1.3.3 User characteristics
+**1.	Basic Reading Skills: users need to know how to read because this will allow them to understand questions and instructions presented in the platform.
+**2.	Multi-Choice question proficiency: All the users need to have some experience fulfilling this type of form to upload and claim objects.
+**3.	Color recognition: users need to be able to accurately recognize colors, some conditions like color blindness could affect the interpretation of the information.
+**4.	Map-Reading Skills: users need to know how to interpret maps, in this case, EAFIT map to approach our automated statistical report, both cases, users and the security department of EAFIT.
+**5.	Affiliation with EAFIT University: users need to be EAFIT user with a valid email for accessing the platform.
+**6.	Languages: users must understand either Spanish or English because the platform is available in these both languages.
+**7.	Basic Numeracy Skills: security workers should have basic numeracy skills, including an understanding of number comparisons, data analysis diagrams, and percentages. This will allow them to understand the statistical report and improve the security in some parts of the campus.
 
-### 1.3.4 Limitations
-**1.** The platform must apply data protection and privacy regulations to ensure the safeness of user information.
+###1.3.4 Limitations
+**1. The platform must apply data protection and privacy regulations to ensure the safeness of user information.
 
-**2.** The software must be optimized for both high-end and low-end computers and devices, using efficient programming practices and a non-SQL database. Database searches should be implemented using a database query language to ensure speediness.
+**2. The software must be optimized for both high-end and low-end computers and devices, using efficient programming practices and a non-SQL database. Database searches should be implemented using a database query language to ensure speediness.
 
-**3.** The software should handle parallel operations, allowing several users to search for objects at the same time, also accommodating searches while security workers upload new objects.
+**3. The software should handle parallel operations, allowing several users to search for objects at the same time, also accommodating searches while security workers upload new objects.
 
-**4.** The platform must record and store information about the person who claimed an object. This data will be used to locate people in case of a claim complaint.
+**4. The platform must record and store information about the person who claimed an object. This data will be used to locate people in case of a claim complaint.
 
-**5.** Users should have the ability to change their passwords on the platform to provide control over their accounts.
+**5. Users should have the ability to change their passwords on the platform to provide control over their accounts.
 
-**6.** The software should incorporate standard signal handshake protocols, such as XON-XOFF and ACK-NACK, to ensure reliable and error-free communication between different system components.
+**6. The software should incorporate standard signal handshake protocols, such as XON-XOFF and ACK-NACK, to ensure reliable and error-free communication between different system components.
 
-**7.** The platform should implement access controls to ensure that objects are not exposed to the general public. Only the objects related to a user's search and correctly answered claim requests should be visible to them.
-## 1.4 Definitions
-**1. Admin:** the developers of the platform and security supervisor.
-**2. Statistical Report:** It is the data analysis report we will provide to the security department to know the places where people lose most objects.
-**3. Claim complaint:** when a person realizes his/her object has been claimed for another person they can send a claim complaint to verify the real owner of the object.
-**4. Security user:** the security users are the security guards that upload the lost object information.
-**5. History:** a database where we can see the claimed objects and the person who claimed them, just the person who is verified as the owner of the object, and admins can see it.
-**6. User:** a person who accesses to platform for asking for, searching for, and claiming their objects.
-**7. Object:** things that are taken to the Objetos Perdidos department. Between the attributes, we can find a form (description). It is made to verify the owner of the object.
-**8. Lost and Found Objects (System):** The web page we are developing.
-**9. Claim Request:** When a person is verified as the owner of an object. He/ She can send a claim request to recover the object.
-# 2. References
+**7. The platform should implement access controls to ensure that objects are not exposed to the general public. Only the objects related to a user's search and correctly answered claim requests should be visible to them.
+##1.4 Definitions
+**1. Admin: the developers of the platform and security supervisor.
+**2. Statistical Report: It is the data analysis report we will provide to the security department to know the places where people lose most objects.
+**3. Claim complaint: when a person realizes his/her object has been claimed for another person they can send a claim complaint to verify the real owner of the object.
+**4. Security user: the security users are the security guards that upload the lost object information.
+**5. History: a database where we can see the claimed objects and the person who claimed them, just the person who is verified as the owner of the object, and admins can see it.
+**6. User: a person who accesses to platform for asking for, searching for, and claiming their objects.
+**7. Object: things that are taken to the Objetos Perdidos department. Between the attributes, we can find a form (description). It is made to verify the owner of the object.
+**8. Lost and Found Objects (System): The web page we are developing.
+**9. Claim Request: When a person is verified as the owner of an object. He/ She can send a claim request to recover the object.
+##2. References
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140930095/1a8d3bb3-c9a8-4bcd-9197-b95216f07f1e)
 ![image](https://github.com/linaballesteros/integrating-project-I/assets/140930095/7cf62bff-18ed-4b87-b2b0-f74a945aaa9b)
 
-- Time wasting: when a person goes to lost objects has to search for between all the lost objects in the room selected to store the objects. That is a waste of time because they are betting the object was taken to the Lost and Found office.	
-- Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
-- Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
+•	Time wasting: when a person goes to lost objects has to search for between all the lost objects in the room selected to store the objects. That is a waste of time because they are betting the object was taken to the Lost and Found office.	
+•	Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
+•	Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
 -------------------
 # 3. Requirements
-## 3.1 External Interfaces
-**3.1.1 User Interface:**
+### 3.1.1 User Interface:
 [EI01] The system shall show the forms of claim requests towards front-end development allowing user use the platform similarly to Google forms (2022 format).
 [EI02]When the system is showing the information, it shall show it using complete rows because that will let people verify the complete information about the object.
 [EI03] When an user wants to search for an object, the web-page should show the searching bar on the top of the screen because Google Chrome and Safari Desktop, because the most used browsers approach this system (until 2023), then people will be more used to this habit than for others positions of the searching bar. 
-**3.1.2 Database:**
+## 3.1.2 Database:
 [EI04] The system shall store the information of the users and objects information (stored and claimed) into a database using Firebase.
-**3.1.3 E-mail verification:
+## 3.1.3 E-mail verification:
 [EI05] After the registration of a user, the system should send an email verification to avoid people external to EAFIT looking for object to steal them.
-**3.1.4 Object uploading system:**
+## 3.1.4 Object uploading system:
 [EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
 
 
 
-**3.3 Usability requirements
-[UR022]. Effectiveness Requirement: If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search.
-[UR023]. Efficiency Requirement: The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.
-[UR024]. Satisfaction Requirement: User satisfaction surveys should consistently yield a score of at least 4.0 out of 5 in terms of ease of use, clarity of provided information, and overall satisfaction with the experience of searching for and retrieving lost objects.
+### 3.3 Usability requirements
 
-[UR025]. Contextual Adaptability Requirement: The system should ensure optimal readability and usability across various screen sizes and resolutions, both on desktop and mobile devices, to accommodate different usage contexts.
+[UR001]. Effectiveness Requirement: If a user wants to search for a lost object, the system shall ensure that a minimum of 85% of users can successfully complete the search and retrieve relevant details about the object within three minutes of initiating the search.
 
-[UR026]. Error Handling and Recovery Requirement: The system shall provide clear and informative error messages whenever a user enters invalid search criteria or experiences connectivity issues. These error messages should guide users on how to correct the issue and continue using the system seamlessly.
+[UR002]. Efficiency Requirement: The system should provide users with an intuitive interface for applying and adjusting filters to refine their search for lost objects. Users should be able to modify filter settings and reapply them without requiring more than four interactions (clicks or taps) on average.
 
-[UR027]. Response Time Requirement: The system shall respond to 90% of search queries and user actions, such as applying filters or viewing object details, within 2 seconds of user interaction to ensure a prompt and responsive user experience.
+[UR003]. Satisfaction Requirement: User satisfaction surveys should consistently yield a score of at least 4.0 out of 5 in terms of ease of use, clarity of provided information, and overall satisfaction with the experience of searching for and retrieving lost objects.
 
-[UR028]. Navigation and Orientation Requirement: The system shall offer a consistent and intuitive navigation structure that allows users to easily navigate back to previous screens or steps within the application. This design approach aims to reduce the risk of user disorientation during the search for lost objects.
+[UR004]. Contextual Adaptability Requirement: The system should ensure optimal readability and usability across various screen sizes and resolutions, both on desktop and mobile devices, to accommodate different usage contexts.
+
+[UR005]. Error Handling and Recovery Requirement: The system shall provide clear and informative error messages whenever a user enters invalid search criteria or experiences connectivity issues. These error messages should guide users on how to correct the issue and continue using the system seamlessly.
+
+[UR006]. Response Time Requirement: The system shall respond to 90% of search queries and user actions, such as applying filters or viewing object details, within 2 seconds of user interaction to ensure a prompt and responsive user experience.
+
+[UR008]. Navigation and Orientation Requirement: The system shall offer a consistent and intuitive navigation structure that allows users to easily navigate back to previous screens or steps within the application.
+
+### 3.4 Perfomance requirements
+
+[RP001]. Simultaneous User Support Requirement: The software system must be capable of supporting a minimum of 50 simultaneous users accessing the lost and found platform at any given time. This ensures that multiple users can interact with the system without experiencing significant delays.
+
+[RP002]. Data Handling Requirement: The software system should efficiently manage and handle lost object information, including item descriptions, images, and associated details. The system must be able to store and retrieve a minimum of 500 distinct lost object records without a noticeable decrease in response time.
+
+[RP003]. Transaction Processing Requirement: The system must handle a minimum of 30 search queries, lost object claims, and updates per minute during regular usage periods. This ensures that users can perform their desired actions without encountering excessive delays.
+
+[RP004]. Peak User Load Requirement: The system should be designed to accommodate peak usage scenarios, such as the start and end of academic terms or events. It must handle a 30% increase in simultaneous users compared to typical usage patterns.
+
+[RP005]. Data Synchronization Requirement: When a lost object's status or availability changes in real time, the system must synchronize this information across all user interfaces and devices within 10 seconds. This ensures that users receive accurate and up-to-date information.
+
+### 3.5 Logicas Database Requirements
+_**a) Types of Information Used by Various Functions:**_
+
+* Lost Object Information: The database must store details such as object name, description, category, image, location where found, and date/time of submission. This information is used by users to search for lost objects.
+* User Information: The database must store user profiles, including names, contact information, and login credentials. This information is used for user authentication and to associate lost object claims with users.
+* Claim History: The database must record the history of claims made by users for specific lost objects, including timestamps and user identifiers. This information allows for transparency and accountability in the claims process.
+* Administrator Information: The database should store administrator profiles, including login credentials and authorization levels. This information is used to manage and oversee the lost and found system.
+* Object Categories: The database should include predefined categories for lost objects, allowing users to easily categorize and search for items.
+
+_**b) Frequency of Use:**_
+
+* Lost Object Information → Accessed frequently when users search for and claim lost objects.
+* User Information → Accessed during user login and when associating claims with users.
+* Claim History → Accessed when reviewing the history of claims for specific objects.
+* Administrator Information → Accessed during administrator login and for managing the system.
+* Object Categories → Accessed when users categorize lost objects during submission.
+
+_**c) Accessing Capabilities:**_
+
+* Lost Object Information → Users can view details and claim objects; administrators can manage and update object statuses.
+* User Information → Users can access their profiles; administrators can manage user accounts.
+* Claim History → Users can view claim history for objects they've claimed; administrators can monitor claim activities.
+* Administrator Information → Administrators can access and manage their profiles.
+* Object Categories → Users can select categories when submitting lost objects.
+
+_**d) Data Entities and Their Relationships:**_
+
+* User and Lost Object → Users claim lost objects; one-to-many relationship.
+* Administrator and Lost Object → Administrators manage lost objects; one-to-many relationship.
+* Lost Object and Category → Lost objects are categorized; many-to-one relationship.
+* User and Claim History → Users have claim history; one-to-many relationship.
+
+_**e) Integrity Constraints:**_
+
+* User Email → Must have a valid domain format.
+* Object Price → Must be a non-negative value.
+* Object Quantity → Must be a non-negative value.
+* Category → Must be selected from predefined options.
+* User Password → Must be a unique combination of letters and numbers.
+
+_**f) Data Retention Requirements:**_
+
+* Objects with Offensive Claims → Offensive claims will be removed.
+* Inactive Users → User accounts inactive for over a year will be deleted.
+* Discontinued Objects → Data of discontinued objects will be removed.
+
+### 3.6 Design constraints
+
+[DC001]. Technology Stack Constraint: The system must be developed using the technology stack of Python, Django, and Firebase, as specified. No other programming languages or frameworks are permitted for the core development of the application.
+
+[DC002]. Integration with Legacy Systems: The system shall incorporate an existing user authentication system used by the university, ensuring seamless integration and a unified login experience for users. The design must accommodate this legacy authentication process.
+
+[DC003]. Data Security and Privacy Compliance: The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data.
+
+[DC004]. Web Accessibility Standards: The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities.
+
+[DC005]. User Experience Consistency: The system's design must maintain a consistent visual and navigational experience across different sections of the application, ensuring a coherent and user-friendly interface.
+
+[DC006]. Cloud Hosting Constraint: The system must be hosted on Firebase hosting, leveraging its infrastructure for scalability and reliability. Alternative hosting platforms are not permissible.
+
+[DC007]. Mobile Responsiveness: The system's design must be responsive, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops.
+
+[DC008]. User Interface Customization: The system design must allow users to customize the appearance of the user interface, including theme colors and font sizes, to enhance user comfort and preference.
+
+[DC009]. External API Integration: The system must integrate with the university's existing notification system API for sending alerts and notifications to users about found objects, claims, and system updates.
+
+[DC010]. Database Structure Constraint: The system design must follow the structure and schema guidelines provided by Firebase, ensuring efficient data storage and retrieval.
