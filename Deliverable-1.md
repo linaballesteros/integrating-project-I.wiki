@@ -17,7 +17,7 @@
   * [3.4 Performance Requirements](#34-performance-requirements)
   * [3.5 Logical Database Requirements](#35-logical-database-requirements)
   * [3.6 Design Constraints](#36-design-constraints)
-* [3. Video](#3-video)
+* [4. Video](#3-video)
 * [5. Project Management](#5-project-management)
 
 
