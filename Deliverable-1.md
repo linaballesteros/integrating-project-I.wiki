@@ -128,12 +128,12 @@ The Lost and Found Objects Management System encompasses a range of major system
 **5. Scalability:** The system is designed to scale according to usage demands. As the number of users and data entries increases, the system maintains responsiveness and reliability.
 
 **6. Browser Compatibility:** User interfaces are designed to be compatible with modern web browsers across various devices and screen sizes. Compatibility testing ensures consistent user experiences.
-### 1.3.3 User characteristics
+### 1.3.3 User Characteristics
 **1. Basic Reading Skills:** users need to know how to read because this will allow them to understand questions and instructions presented in the platform.
 **2. Multi-Choice question proficiency:** All the users need to have some experience fulfilling this type of form to upload and claim objects.
-**3. Color recognition: **users need to be able to accurately recognize colors, some conditions like color blindness could affect the interpretation of the information.
-**4. Map-Reading Skills: **users need to know how to interpret maps, in this case, EAFIT map to approach our automated statistical report, both cases, users and the security department of EAFIT.
-**5. Affiliation with EAFIT University: **users need to be EAFIT user with a valid email for accessing the platform.
+**3. Color recognition:** users need to be able to accurately recognize colors, some conditions like color blindness could affect the interpretation of the information.
+**4. Map-Reading Skills:** users need to know how to interpret maps, in this case, EAFIT map to approach our automated statistical report, both cases, users and the security department of EAFIT.
+**5. Affiliation with EAFIT University:** users need to be EAFIT user with a valid email for accessing the platform.
 **6. Languages:** users must understand either Spanish or English because the platform is available in these both languages.
 **7. Basic Numeracy Skills:** security workers should have basic numeracy skills, including an understanding of number comparisons, data analysis diagrams, and percentages. This will allow them to understand the statistical report and improve the security in some parts of the campus.
 
