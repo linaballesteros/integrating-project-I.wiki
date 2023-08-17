@@ -53,6 +53,7 @@ Create the high-level diagram with my team, organize some of the functionalities
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales
 ### Juan Esteban García
+Some obstacles that we face is the distribution of time
 ### Lina Sofía Ballesteros
 Some obstacles may be the distribution of time, taking into account that the following weeks will be busier, the coordination with the team for meetings and the agreement in the development and functionalities of the web platform as a team.
 
@@ -68,7 +69,7 @@ Some obstacles may be the distribution of time, taking into account that the fol
 
 ### David Grisales:
 ### Juan Esteban García
-
+Organizing the demo for the presentation.
 ### Lina Sofía Ballesteros
 Last week I was in charge of reviewing the details of delivery 1, reviewing some tools that we will use for the project and creating the respective demo, organizing the suggested tasks such as assignment of the first tasks or requirements within the backlog with the team members.
 
