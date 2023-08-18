@@ -77,6 +77,7 @@ Last week I was in charge of reviewing the details of delivery 1, reviewing some
 
 
 ## What are you going to do this week? :speech_balloon:
+This week I'm going to continue with the database and users management.
 ### David Grisales
 Start developing forms for claim request.
 ### Juan Esteban García
