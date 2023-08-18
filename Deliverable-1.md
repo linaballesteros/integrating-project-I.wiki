@@ -189,7 +189,7 @@ The Lost and Found Objects Management System encompasses a range of major system
 - Lack of security: when a person claims an object can give false information, for instance, their ID, and easily steal the object. 
 - Lack of decreasing: the people do not know what objects are most likely to lose in some part, if they know what objects are more likely to be lost they can avoid losing them before getting to the place.
 -------------------
-# 3. Requirements
+# 3. Specific Requirements
 
 ### 3.1.1 User Interfaces:
 - [EI01] The system shall show the forms of claim requests towards front-end development allowing user use the platform similarly to Google forms (2022 format).
