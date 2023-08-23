@@ -205,6 +205,28 @@ The Lost and Found Objects Management System encompasses a range of major system
 - [EI06] When a security worker wants to register a new object in the platform, the system shall show the forms questions to the security worker towards the selected phone to create content in the platform to keep control of the information in the platform. 
 
 ## 3.2 Functions
+| Code     | Requirement                                                                                                                                                                           |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [RF001]  | If a user loses an object, the system shall allow the user to search objects.                                                                                                      |
+| [RF002]  | After finding the object, the system should have the feature to fulfill a claim request for the lost objects by providing proof of ownership.                                   |
+| [RF003]  | When entering the web application, the authentication system should authorize the access of an allowed user checking that is part of the university community and not letting in those who are not part of it. |
+| [RF004]  | If a user takes an object to the lost and found office, the system shall provide the option to publish the lost object giving limited information of the object for security reasons.          |
+| [RF005]  | If the user wants to connect on different electronic devices with internet, the system could be able to use a cell phone or computer to access the web on any brand of cell phone or computer.   |
+| [RF006]  | To create an analysis of the phenomenon the statistical panel could give the option to generate an automated report that indicates which are the objects that are lost the most, the places and the quantity. |
+| [RF007]  | Upon entering the web application, the authentication system should allow the user to login into their account which needs to be associated with their institutional email address.       |
+| [RF008]  | If the user needs to keep track of lost items, the system should have an option to enable notifications if an item was lost in the email at real time.                               |
+| [RF009]  | If users and administrators want to see the objects that have been returned, the system could show the history of returned objects and the information of the person who claimed it in the web at real time. |
+| [RF010]  | If a foreign user wants to use the site the system could have an option to change the language on the web with the option to choose more than one language.                         |
+| [RF011]  | If the user wants to find the lost object faster, the system could have a tag and category system to organize and classify lost items efficiently on the web for more than one type of object. |
+| [RF012]  | If the user delivers a lost item, the system could give rewards or incentives to encourage the return of found items in the user's account like a coupon.                         |
+| [RF013]  | If a new user wants to use the platform, the system shall ask for signing up the user in the database and should verify the data, like a phone number or institutional email address. |
+| [RF014]  | If a user wants to search for a lost object the platform should ask for some data like location, where the object was lost, the date, etc.                                              |
+| [RF015]  | If an object is on the platform for more than two weeks and the owner does not reclaim it, the platform could remove the object from the database and alert the vigilant department to document it elsewhere, like in a spreadsheet. |
+| [RF016]  | If a person shows suspicious behavior, like looking for an object on a different day with different data, the system shall alert the vigilant department that there is a suspicious person. |
+| [RF017]  | If a person wants to see the platform in either dark theme or light theme, the platform could have a pre-made frontend for dark and light themes.                                    |
+| [RF018]  | If many people claim they are the owners of the same object, the system shall alert the vigilant department about the situation, as they should verify the real owner of the object. |
+| [RF019]  | When a user enters the web application, the main menu could have an option to visualize a map of the most lost objects on campus, specifying certain places or blocks on campus. |
+| [RF020]  | When users send claim requests, the admin panel shall allow admins to accept or reject a claim request depending on the veracity of the claim request.                                 |
 
 ## 3.3 Usability Requirements
 
