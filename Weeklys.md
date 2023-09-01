@@ -96,3 +96,67 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### As a Team:
 - Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
 - Made the High Level Diagram of our project.
+
+
+
+# Week 6 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+I created the first claim request of the project.
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+I am going to correct some lines of the code to make it run correctly.
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+Yes. My lack of experience led me to errors in the code that I did not understand.
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+### As a Team:
+We had the first meeting with our project coordinators, Juan Sebastián Guerra and Juan David Prieto. During the meeting, we explained our project vision to them. As a result, we received the first minutes, listing our agreements, challenges, opportunities, and a summary of the meeting.
+
+# Week 7 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- I corrected the code and collaborated with the deployment diagram of our project.
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+- I am going to connect our first claim request with our database.
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+
+
+### As a Team:
+
