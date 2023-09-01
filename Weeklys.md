@@ -104,7 +104,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-I created the first claim request of the project.
+- I created the first claim request of our project.
 ### Juan Esteban García
 
 ### Lina Sofía Ballesteros
@@ -113,7 +113,7 @@ I created the first claim request of the project.
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
-I am going to correct some lines of the code to make it run correctly.
+- I am going to correct some lines of the code in the form to make it runs correctly.
 ### Juan Esteban García
 
 ### Lina Sofía Ballesteros
@@ -121,21 +121,21 @@ I am going to correct some lines of the code to make it run correctly.
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-Yes. My lack of experience led me to errors in the code that I did not understand.
+- My lack of experience led me to errors in the code that I did not understand.
 ### Juan Esteban García
 
 ### Lina Sofía Ballesteros
 
 
 ### As a Team:
-We had the first meeting with our project coordinators, Juan Sebastián Guerra and Juan David Prieto. During the meeting, we explained our project vision to them. As a result, we received the first minutes, listing our agreements, challenges, opportunities, and a summary of the meeting.
+- We had the first meeting with our project coordinators, Juan Sebastián Guerra and Juan David Prieto. During the meeting, we explained our project vision to them. As a result, we received the first minutes, listing our agreements, challenges, opportunities, and a summary of the meeting.
 
 # Week 7 :dart:
 
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- I corrected the code and collaborated with the deployment diagram of our project.
+- I corrected the code of the form and collaborated with the deployment diagram of our project.
 ### Juan Esteban García
 
 ### Lina Sofía Ballesteros
