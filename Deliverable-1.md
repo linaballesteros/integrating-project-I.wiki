@@ -209,7 +209,7 @@ The Lost and Found Objects Management System encompasses a range of major system
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [RF01]   | If a logged user wants to check if a lost object is in the web-app, then the system shall provide the user with the ability to search objects using a searching bar.                        |
 | [RF02]   | After a logged user found the object, the system should provide the user with the ability to fill out a form with stored questions from the database about the object.                 |
-| [RF03]   | When a user or a security worker taps the option “statistical report” on the main menu, the system should provide the user with the ability to know which are the most lost objects on campus, placing them in specific places or blocks of the campus using a map of EAFIT. |
+| [RF03]   | When a logged user or a logged security worker taps the option “statistical report” on the main menu, the system should provide the user with the ability to know which are the most lost objects on campus, placing them in specific places or blocks of the campus using a map of EAFIT. |
 | [RF04]   | When entering the web application for the first time and tapping the option “sign up”, the system should provide the user with the ability to create an account by filling out char-fields with labels: e-mail, password, and cell phone number. |
 | [RF05]   | After the user fulfilled the sign-up form, the system shall verify the given e-mail given by the user ends with “@eafit.edu.co”.                                                     |
 | [RF06]   | After verified the email, the system should send an email to the given e-mail with a link to verify the e-mail is real.                                                              |
@@ -218,17 +218,17 @@ The Lost and Found Objects Management System encompasses a range of major system
 | [RF09]   | When an user taps “log in” in the default page, the system should provide the member with the ability to fill out his e-mail and password to access into his account.                   |
 | [RF10]   | After the user fulfilled log in form questions, the system shall look for the given data in the database (object user) and let the user enter to the web page if the data is found. Otherwise, the system should provide a message error to the user telling him is not registered in the platform and have to create an account. |
 | [RF11]   | If a logged user selects “notify me” when searched for a lost and non-found object, then the system should send an e-mail to the user telling “the object your searched for (with these characteristics) was found” in the moment the object is uploaded. |
-| [RF12]   | If an user or a security user taps the option “feed” in the main menu, then the system could provide the user with the ability to see a history of returned objects and the information of the person who claimed it in the web at real time. |
-| [RF13]   | If an user or a security user taps the option language on settings, then the system could provide the user with the ability to change the language between Spanish-English on the web. |
-| [RF14]   | If an user is logged, then the system could provide the user with the ability to organize and classify lost items efficiently on the web for more than one type of object using tags and a category system. |
-| [RF15]   | The system could assign rewards or incentives to the user account of the person that returned the lost object to the security worker for encouraging returning lost items. |
+| [RF12]   | If a logged user or a logged security user taps the option “feed” in the main menu, then the system could provide the user with the ability to see a history of returned objects and the information of the person who claimed it in the web at real time. |
+| [RF13]   | If a logged user or a logged security user taps the option language on settings, then the system could provide the user with the ability to change the language between Spanish-English on the web. |
+| [RF14]   | If a user is logged in, then the system could provide the user with the ability to organize and classify lost items efficiently on the web for more than one type of object using tags and a category system. |
+| [RF15]   | The system could assign rewards or incentives to the user account of the person that returned the lost object to the security worker to encourage returning lost items. |
 | [RF16]   | If an object has been on the system for more than two weeks and the owner has not reclaimed it yet, then the system should remove the object from the database and alert the security department to document it elsewhere, like in a spreadsheet. |
 | [RF17]   | If a logged user looks for more than 20 objects with incorrectly filled out claim request in less than a week, then the system should mark the user as suspicious. |
-| [RF18]   | If a logged user is marked as suspicious, then the system should alert the security department telling the e-mail of the user, the amount of objects and the period of time the member has been searching for the objects. |
+| [RF18]   | If a user is marked as suspicious, then the system should alert the security department telling the e-mail of the user, the amount of objects and the period of time the member has been searching for the objects. |
 | [RF19]   | If a logged user enters to settings, then the system should provide the user with the ability to switch the theme of the web app between dark and light. |
-| [RF20]   | The system should notify the vigilancia EAFIT notification center with the users that have submitted the claim request for the same object. |
-| [RF21]   | If a logged security user taps “notification center”, then the system should provide the security user with the ability to see messages about extraordinary events (suspicious behavior and many people claimed the same object). |
-| [RF22]   | When a logged user sends a claim request correctly, the system shall give the id of the object to the user for claiming the object at Lost and Found office. |
+| [RF20]   | The system should notify the Vigilancia EAFIT notification center of the users that have submitted the claim request for the same object. |
+| [RF21]   | If a logged security user taps “notification center”, then the system should provide the security user with the ability to see messages about extraordinary events (suspicious behavior and many people claiming the same object). |
+| [RF22]   | When a logged user sends a claim request correctly, the system shall give the ID of the object to the user for claiming the object at the Lost and Found office. |
 
 ## 3.3 Usability Requirements
 
