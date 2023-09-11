@@ -10,7 +10,12 @@
   * [2.1 Mockup login](#21-Mockup-login)
   * [2.2 Mockup register](#21-Mockup-register)
   * [2.3 Mockup User profile](#22-User-profile)
-  * [2.4 Mockup 
+  * [2.4 Mockup history objects](24-history-objects)
+  * [2.5 Mockcup claim request of the object](#25-claim-request-of-the-object)
+  * [2.6 Mockup search of the object](#26-search-of-the-object)
+  * [2.7 Mockup publish object](#27-Mockup-publish-object)
+  * [2.8 Mockup home](#28-Mockup-home)
+  * [2.9 Mockup admin Analytics](#29-Mockup-admin-Analytics)
 * [4. Video](#4-Video)
 
 ----------------------
