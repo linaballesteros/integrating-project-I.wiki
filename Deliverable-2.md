@@ -93,3 +93,5 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 [README.md](README.md)
 
 # 4. Video
+
+[Video](https://youtu.be/ofWBPaVMXjc?si=gAeiQnfBIQJBxU9K)
