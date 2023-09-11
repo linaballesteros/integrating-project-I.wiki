@@ -30,7 +30,7 @@
 ## 1.2 Component Diagram
 ![1 2](https://github.com/linaballesteros/integrating-project-I/assets/104111033/9a8eb6c7-902c-4f2d-9ece-354af9b88929)
 
-link: https://app.genmymodel.com/api/projects/_d4eC8EznEe6SCbCxmAtZhg/custom-xmi
+Link: https://app.genmymodel.com/api/projects/_d4eC8EznEe6SCbCxmAtZhg/custom-xmi
 ----------------------
 
 ## 1.3 Data Model 
