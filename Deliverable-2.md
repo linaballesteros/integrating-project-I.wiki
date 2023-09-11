@@ -36,7 +36,7 @@ link: https://app.genmymodel.com/api/projects/_d4eC8EznEe6SCbCxmAtZhg/custom-xmi
 ## 1.3 Data Model 
 ![1 3](https://github.com/linaballesteros/integrating-project-I/assets/104111033/cd025204-4ae7-4222-b3a8-8b231d786558)
 
-link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
+Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 ----------------------
 
 # 2. Mockups
