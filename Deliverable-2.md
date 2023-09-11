@@ -18,6 +18,8 @@
   * [2.9 Mockup admin Analytics](#29-Mockup-admin-Analytics)
 * [3. Repository](#3-Repository) 
 * [4. Video](#4-Video)
+* [5. Project management](#5-Project-management)
+  * [5.1 Retrospectives](#51-Retrospectives)
 
 ----------------------
 
@@ -96,7 +98,32 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 
 - [Video](https://youtu.be/ofWBPaVMXjc?si=gAeiQnfBIQJBxU9K)
 
+--------------------------------
 # 5. Project Management
 - See [Weeklys](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 - See [Retrospective](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 - See [Backlog](https://github.com/users/linaballesteros/projects/1)
+
+## 5.1 Retrospectives
+
+_*What should we continue to do (best practices)?*_
+
+* Regular Communication: We will maintain our commitment to regular communication and collaboration. We'll make sure to have our daily or weekly meetings to discuss progress, issues, and updates because effective communication remains critical to our project's success.
+
+* Testing and Quality Assurance: We will uphold our dedication to testing and quality assurance. We'll continue to test our application regularly for bugs, issues, and security vulnerabilities. We'll also work on implementing automated testing to streamline this process further.
+
+_*What should we start doing (process improvements)?*_
+
+* Code Reviews: We'll initiate a formal code review process if we haven't already. Code reviews can help us identify issues early, enhance code quality, and promote knowledge sharing among team members.
+
+* User Feedback Loop: We'll start collecting and actively seeking user feedback to better understand their needs and pain points. This will guide our development efforts and help us prioritize features and improvements effectively.
+
+* Performance Monitoring: We'll begin monitoring our web application's performance in production. Tools like New Relic or Datadog can help us identify and address performance bottlenecks.
+
+-*What should we stop doing (process problems and bottlenecks)?*_
+
+* Overcommitting: We'll avoid overcommitting to unrealistic deadlines or taking on too many tasks at once. We'll set achievable goals and prioritize work effectively to maintain a sustainable pace.
+
+* Lack of Documentation: We'll cease neglecting documentation. We'll ensure that all team members actively contribute to and maintain documentation to enhance knowledge sharing and ease the onboarding of new team members.
+
+* Uncontrolled Scope Changes: We'll avoid allowing uncontrolled scope changes. We'll clearly define project requirements and adhere to them. Any changes will be documented, reviewed, and approved before implementation.
