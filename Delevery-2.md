@@ -6,6 +6,7 @@
   * [1.2 Component Diagram](#12-Component-Diagram)
   * [1.3 Data Model](#13-Data-Model)
 * [2. Mockups](#2-Mockups)
+  *[2.1 Mockup login] (#21-Mockup-login)
 * [4. Video](#4-Video)
 
 ----------------------
@@ -28,5 +29,11 @@ link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 ----------------------
 
 # 2. Mockups
-
+## 2.1 Mockup login
+![Login](https://github.com/linaballesteros/integrating-project-I/assets/104111033/2b16e619-3e99-49b0-ad38-2db3f3c59678)
+----------------------
+## 2.2 Mockup register
+![Register](https://github.com/linaballesteros/integrating-project-I/assets/104111033/01bc513a-9aff-4d15-8115-519e4e2df61c)
+----------------------
+##
 # 4. Video
