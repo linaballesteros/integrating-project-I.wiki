@@ -94,4 +94,9 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 
 # 4. Video
 
-[Video](https://youtu.be/ofWBPaVMXjc?si=gAeiQnfBIQJBxU9K)
+- [Video](https://youtu.be/ofWBPaVMXjc?si=gAeiQnfBIQJBxU9K)
+
+# 5. Project Management
+- See [Weeklys](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
+- See [Retrospective](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
+- See [Backlog](https://github.com/users/linaballesteros/projects/1)
