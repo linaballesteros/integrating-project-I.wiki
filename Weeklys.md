@@ -106,6 +106,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - I created the first claim request of our project.
 ### Juan Esteban García
+- I started to investigate how to move the data from the django database to firebase, besides looking for different functions provided by the firebase library.
 
 ### Lina Sofía Ballesteros
 
@@ -115,6 +116,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales
 - I am going to correct some lines of the code in the form to make it runs correctly.
 ### Juan Esteban García
+- I will implement what I learned in the project 
 
 ### Lina Sofía Ballesteros
 
@@ -123,6 +125,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - My lack of experience led me to errors in the code that I did not understand.
 ### Juan Esteban García
+- Adequate time management when it comes to working on the project, but from my side 
 
 ### Lina Sofía Ballesteros
 
@@ -137,7 +140,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - I corrected the code of the form and collaborated with the deployment diagram of our project.
 ### Juan Esteban García
-
+- I made corrections in the code for optimization when making updates to the firebase database.
 ### Lina Sofía Ballesteros
 
 
@@ -146,6 +149,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales
 - I am going to connect our first claim request with our database.
 ### Juan Esteban García
+- Implementing the filter with firebase.
 
 ### Lina Sofía Ballesteros
 
@@ -154,6 +158,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 
 ### Juan Esteban García
+- The time at work in the project. 
 
 ### Lina Sofía Ballesteros
 
