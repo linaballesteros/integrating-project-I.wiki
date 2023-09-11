@@ -42,7 +42,8 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 # 2. Mockups
 
 ## 2.1 Mockup Login
-![Login](https://github.com/linaballesteros/integrating-project-I/assets/104111033/2b16e619-3e99-49b0-ad38-2db3f3c59678)
+![inisio](https://github.com/linaballesteros/integrating-project-I/assets/104111033/287a8379-d18b-4aca-9612-ba6f73abed76)
+
 
 ----------------------
 ## 2.2 Mockup Register
