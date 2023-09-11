@@ -16,6 +16,7 @@
   * [2.7 Mockup publish object](#27-Mockup-publish-object)
   * [2.8 Mockup home](#28-Mockup-home)
   * [2.9 Mockup admin Analytics](#29-Mockup-admin-Analytics)
+* [3. Repository](#3-Repository) 
 * [4. Video](#4-Video)
 
 ----------------------
@@ -86,6 +87,8 @@ link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 ![analisis](https://github.com/linaballesteros/integrating-project-I/assets/104111033/24fdadf6-8cb0-4b2d-92b6-43837933d878)
 
 -----------------------------
+# 3. Repository
 
+[README](./README.md)
 
 # 4. Video
