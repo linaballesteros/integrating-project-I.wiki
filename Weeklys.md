@@ -97,7 +97,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - Had a meeting with our teacher Paola Vallejo reviewing the progress we have made in the first delivery, corrections and resolution of doubts with the development of the next activities.
 - Made the High Level Diagram of our project.
 
-
+-------------------------
 
 # Week 6 :dart:
 
@@ -109,9 +109,11 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I started to investigate how to move the data from the django database to firebase, besides looking for different functions provided by the firebase library.
 
 ### Lina Sofía Ballesteros
+-I was reviewing how delivery 1 went and reviewing the requirements to see how to correct them
 
 
 ## What are you going to do this week? :speech_balloon:
+
 
 ### David Grisales
 - I am going to correct some lines of the code in the form to make it runs correctly.
@@ -119,6 +121,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I will implement what I learned in the project 
 
 ### Lina Sofía Ballesteros
+- This week I am going to work on how to integrate the search options with the demo already presented before
 
 
 ## Are there any obstacles in the way? :speech_balloon:
@@ -128,7 +131,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - Adequate time management when it comes to working on the project, but from my side 
 
 ### Lina Sofía Ballesteros
-
+- Lack of knowledge of certain technologies and tools to be used in the project
 
 ### As a Team:
 - We had the first meeting with our project coordinators, Juan Sebastián Guerra and Juan David Prieto. During the meeting, we explained our project vision to them. As a result, we received the first minutes, listing our agreements, challenges, opportunities, and a summary of the meeting.
@@ -142,7 +145,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### Juan Esteban García
 - I made corrections in the code for optimization when making updates to the firebase database.
 ### Lina Sofía Ballesteros
-
+- I have been reviewing the requirements, deliverable 2 and learning about certain development aspects that I need to complete my requirement
 
 ## What are you going to do this week? :speech_balloon:
 
@@ -152,6 +155,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - Implementing the filter with firebase.
 
 ### Lina Sofía Ballesteros
+- I am going to work on searching for objects with the filters and fixing some bugs
 
 
 ## Are there any obstacles in the way? :speech_balloon:
@@ -161,7 +165,44 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - The time at work in the project. 
 
 ### Lina Sofía Ballesteros
+- The distribution of time taking into account that we have other academic duties.
 
 
 ### As a Team:
+- We reviewed what each one is doing, we organized the structure of certain aspects of the project such as user views and certain functionalities
+
+# Week 8 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- I corrected the code of the form and collaborated with the deployment diagram of our project.
+### Juan Esteban García
+- I made corrections in the code for optimization when making updates to the firebase database.
+### Lina Sofía Ballesteros
+- I was working on the search by categories, blocks, date and time and on the creation of the diagrams and mockup from the HTML templates
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+- I am going to connect our first claim request with our database.
+### Juan Esteban García
+- Implementing the filter with firebase.
+
+### Lina Sofía Ballesteros
+- I am going to organize the readme of the repository with the specifications and continue working on my requirements.
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+
+### Juan Esteban García
+- The time at work in the project. 
+
+### Lina Sofía Ballesteros
+- Thedoubts with certain aspects about development that we still have to organize well.
+
+### As a Team:
+- We reviewed individual progress and how to integrate it into the project, we clarified certain functional aspects and looked at security measures.
+
 
