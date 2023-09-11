@@ -92,7 +92,7 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 -----------------------------
 # 3. Repository
 
-[README.md](README.md)
+[README.md](https://github.com/linaballesteros/integrating-project-I#readme)
 
 # 4. Video
 
