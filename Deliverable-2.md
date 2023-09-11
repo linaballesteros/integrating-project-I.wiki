@@ -120,7 +120,7 @@ _*What should we start doing (process improvements)?*_
 
 * Performance Monitoring: We'll begin monitoring our web application's performance in production. Tools like New Relic or Datadog can help us identify and address performance bottlenecks.
 
--*What should we stop doing (process problems and bottlenecks)?*_
+_*What should we stop doing (process problems and bottlenecks)?*_
 
 * Overcommitting: We'll avoid overcommitting to unrealistic deadlines or taking on too many tasks at once. We'll set achievable goals and prioritize work effectively to maintain a sustainable pace.
 
