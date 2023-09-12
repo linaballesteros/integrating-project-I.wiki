@@ -200,7 +200,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - The time at work in the project. 
 
 ### Lina Sofía Ballesteros
-- Thedoubts with certain aspects about development that we still have to organize well.
+- The doubts with certain aspects about development that we still have to organize well.
 
 ### As a Team:
 - We reviewed individual progress and how to integrate it into the project, we clarified certain functional aspects and looked at security measures.
