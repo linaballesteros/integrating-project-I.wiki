@@ -160,7 +160,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-
+- Lack of experience defining requirements.
 ### Juan Esteban García
 - The time at work in the project. 
 
@@ -195,7 +195,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-
+- No
 ### Juan Esteban García
 - The time at work in the project. 
 
