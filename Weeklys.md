@@ -205,4 +205,38 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### As a Team:
 - We reviewed individual progress and how to integrate it into the project, we clarified certain functional aspects and looked at security measures.
 
+--------------------
+# Week 9 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+
+### Juan Esteban García
+
+### Lina Sofía Ballesteros
+- Last week I worked on the html views of the page (templates), searching filters and fixed some bugs in the django admin database.
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+
+### Juan Esteban García
+
+
+### Lina Sofía Ballesteros
+- This week I am going to work on the CRUD actions for the security guard when publishing an object in the web application.
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+
+### Juan Esteban García
+
+
+### Lina Sofía Ballesteros
+- Confusion in some functional aspects and changes in its structure due to security measures.
+
+### As a Team:
 
