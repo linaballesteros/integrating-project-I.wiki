@@ -77,7 +77,7 @@ Link: https://app.genmymodel.com/api/projects/_dgA8UE0LEe6SCbCxmAtZhg/custom-xmi
 
 # 2.7 Mockup Publish Object
 
-![publishobject](https://github.com/linaballesteros/integrating-project-I/assets/104111033/823ece6b-65b9-4c55-b11a-bae0629f6028)
+![publishobject](https://github.com/linaballesteros/integrating-project-I/assets/140737132/de3b0859-49d7-44b1-a78c-0eafd8c08954)
 
 ---------------------------
 # 2.8 Mockup Home 
