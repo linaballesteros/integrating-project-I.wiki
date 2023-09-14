@@ -160,7 +160,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- Lack of experience defining requirements.
+- No
 ### Juan Esteban García
 - The time at work in the project. 
 
@@ -176,7 +176,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- I corrected the code of the form and collaborated with the deployment diagram of our project.
+- I corrected the requirements of our first deliverable.
 ### Juan Esteban García
 - I made corrections in the code for optimization when making updates to the firebase database.
 ### Lina Sofía Ballesteros
@@ -195,7 +195,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- No
+- Lack of experience defining requirements.
 ### Juan Esteban García
 - The time at work in the project. 
 
@@ -211,6 +211,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
+- I connected our database with the claim request form and implemented a security system to filter objects according to given data from the user.
 
 ### Juan Esteban García
 
@@ -221,7 +222,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
-
+- I am going to create more templates about the forms of the objects to increase security.
 ### Juan Esteban García
 
 
@@ -231,7 +232,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-
+- Lack of time because we have other tasks to complete.
 ### Juan Esteban García
 
 
