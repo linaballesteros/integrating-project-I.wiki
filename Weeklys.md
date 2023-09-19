@@ -239,4 +239,5 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - Confusion in some functional aspects and changes in its structure due to security measures.
 
 ### As a Team:
+- Had a meeting before our sprint review to check final details for this delivery including pitch and functional development
 
