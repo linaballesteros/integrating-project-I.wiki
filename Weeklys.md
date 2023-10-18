@@ -253,7 +253,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Lina Sofía Ballesteros
-- 
+- Last week I started 
 
 
 ## What are you going to do this week? :speech_balloon:
