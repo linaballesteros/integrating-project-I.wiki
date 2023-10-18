@@ -241,3 +241,134 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### As a Team:
 - Had a meeting before our sprint review to check final details for this delivery including pitch and functional development
 
+--------------------
+# Week 10 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- 
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+-
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+-
+### Lina Sofía Ballesteros
+- 
+
+### As a Team:
+- 
+
+--------------------
+# Week 11 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+-
+
+### Lina Sofía Ballesteros
+- 
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+- 
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- 
+
+### As a Team:
+- 
+
+--------------------
+# Week 12 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+-Last week I improved the page's security system regarding whether you are logged in or not.
+
+### Lina Sofía Ballesteros
+- Last week I worked on the html views of the page (templates), searching filters and fixed some bugs in the django admin database.
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- 
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- 
+
+### As a Team:
+- 
+
+--------------------
+# Week 13 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- 
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales
+- 
+
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- 
+
+### As a Team:
+- 
