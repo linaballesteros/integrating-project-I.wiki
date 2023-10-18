@@ -214,7 +214,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I connected our database with the claim request form and implemented a security system to filter objects according to given data from the user.
 
 ### Juan Esteban García
--Last week I improved the page's security system regarding whether you are logged in or not.
+- Last week I improved the page's security system regarding whether you are logged in or not.
 
 ### Lina Sofía Ballesteros
 - Last week I worked on the html views of the page (templates), searching filters and fixed some bugs in the django admin database.
@@ -225,7 +225,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales
 - I am going to create more templates about the forms of the objects to increase security.
 ### Juan Esteban García
--I am going to connect the perfil user with the database. 
+- I am going to connect the perfil user with the database. 
 ### Lina Sofía Ballesteros
 - This week I am going to work on the CRUD actions for the security guard when publishing an object in the web application.
 
@@ -234,7 +234,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Lack of time because we have other tasks to complete.
 ### Juan Esteban García
--The time to work. 
+- The time to work. 
 ### Lina Sofía Ballesteros
 - Confusion in some functional aspects and changes in its structure due to security measures.
 
