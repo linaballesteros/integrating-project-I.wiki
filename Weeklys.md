@@ -314,10 +314,10 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Juan Esteban García
--Last week I improved the page's security system regarding whether you are logged in or not.
+- 
 
 ### Lina Sofía Ballesteros
-- Last week I worked on the html views of the page (templates), searching filters and fixed some bugs in the django admin database.
+- 
 
 
 ## What are you going to do this week? :speech_balloon:
