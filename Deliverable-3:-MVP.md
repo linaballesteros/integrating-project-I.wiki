@@ -22,7 +22,7 @@
 # 1. Architecture & Data
 
 ## 1.1 Deployment Diagram
-![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/3f69b81e-cf7d-4441-b22b-b2491ac0101e)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/5f7376eb-25a6-40fa-a58a-beb61c0b841f)
 
 
 
@@ -32,7 +32,7 @@
 
 ----------------------
 ## 1.2 Component Diagram
-[image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/0eaf31a1-e19e-49ae-a641-bdfe20aadb1c)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/9ce1b060-146b-44ad-b4d2-b6e3c1f1f4ac)
 
 
 
@@ -45,7 +45,7 @@
 ----------------------
 
 ## 1.3 Data Model 
-[image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/62846994-4078-4c65-9539-cd2b40794bcb)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/da804b8e-8765-4c93-82e0-1166631d2206)
 
 ----------------------
 
