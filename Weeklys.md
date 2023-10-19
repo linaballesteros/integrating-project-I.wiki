@@ -259,7 +259,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
-- I am going to start developing "notify me" function
+- I am going to start developing the "notify me" function
 
 ### Juan Esteban García
 -
