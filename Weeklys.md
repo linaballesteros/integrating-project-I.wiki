@@ -247,7 +247,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I connected a new template with view-function claim.
 
 ### Juan Esteban García
 - 
@@ -259,7 +259,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
--
+- I am going to start developing "notify me" function
 
 ### Juan Esteban García
 -
@@ -269,7 +269,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- The lack of knowledge led me to harder work and more time spent in the task I performed this week.
 ### Juan Esteban García
 -
 ### Lina Sofía Ballesteros
@@ -284,7 +284,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I attended the meeting with the teacher to give us feedback about sprint 2.
 
 ### Juan Esteban García
 -
@@ -296,7 +296,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
-- 
+- I am going to start developing "notify me" function
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -306,7 +306,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## Are there any obstacles in the way? :speech_balloon:
 
 ### David Grisales:
-- 
+- New things and more complex diagrams tend to be confusing.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -321,7 +321,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I started developing the "notify me" function.
 
 ### Juan Esteban García
 - 
@@ -333,7 +333,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
-- 
+- I am going to finish developing the "notify me" function and start implementing RF22.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -343,7 +343,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## Are there any obstacles in the way? :speech_balloon:
 
 ### David Grisales:
-- 
+- I had a problem with my account and that delayed my progress.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -358,7 +358,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I completed "notify me" function and ID-sending of claiming process.
 
 ### Juan Esteban García
 - 
@@ -370,7 +370,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I am going to review sprint 4 requirements.
 
 ### Juan Esteban García
 - 
@@ -380,7 +380,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- Using git pull and git push carelessly could ruin my teammate's work.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
