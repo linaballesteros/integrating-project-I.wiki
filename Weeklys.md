@@ -276,7 +276,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - The management of information and the structure of claim requests is complex.
 
 ### As a Team:
-- As a team we are going to consult about the tools that we need to install or use to develop the corresponding requirements.
+- As a team we are going to consult the tools we need to install or use to develop the corresponding requirements.
 
 --------------------
 # Week 11 :dart:
@@ -327,7 +327,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Lina Sofía Ballesteros
-- 
+- Last week I was reviewing the management of the objects in the database, adding new ones with 3 new attributes that teacher Paola recommended  us and that we should use.
 
 
 ## What are you going to do this week? :speech_balloon:
@@ -337,19 +337,20 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
-- 
+- This week I am going to review the diagrams of delivery 3 taking into account the feedback that was given to us to improve them.
 
 
 ## Are there any obstacles in the way? :speech_balloon:
+
 ### David Grisales:
 - 
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
-- 
+- Prioritizing which requirements should be done first, taking into account the time and effort required for this classification.
 
 ### As a Team:
-- 
+- As a team we began to discuss security aspects that we must implement, such as the fact that objects should not be displayed on the home page.
 
 --------------------
 # Week 13 :dart:
@@ -363,14 +364,19 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Lina Sofía Ballesteros
-- 
+- Last week I was working on project analytics and showing the history with updated object information.
 
 
 ## What are you going to do this week? :speech_balloon:
 
-### David Grisales
+### David Grisales:
 - 
 
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- This week I am going to specify details of delivery 3 and I am going to fix some bugs on the website.
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
@@ -378,7 +384,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
-- 
+- Time management and the difficulty of properly managing team meetings.
 
 ### As a Team:
-- 
+- As a team we are going to meet to organize the sprint review and review the latest details of the delivery.
