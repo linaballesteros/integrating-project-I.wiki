@@ -11,6 +11,7 @@
   * [2.2 Slogan](#21-Slogan)
   * [2.3 Color Palette](#21-Color-Palette)
   * [2.4 Users & Audience](24-Users-&-Audience)
+  * [2.4 Screenshots](24-Screenshots)
 * [3. Repository](#3-Repository) 
 * [4. Video](#4-Video)
 * [5. Project management](#5-Project-management)
@@ -70,45 +71,34 @@
 
 
 ----------------------
-## 2.4 Mockup Objects History
+## 2.4 Users & Audience
 
-![History](https://github.com/linaballesteros/integrating-project-I/assets/104111033/071d3fb1-6ebd-4c7e-bd64-a87fccabf940)
-
-----------------------
-## 2.5 Mockup Claim Request
-
-![claim_request](https://github.com/linaballesteros/integrating-project-I/assets/104111033/652638ee-b434-483c-92e5-8386f965b7cd)
+- Seeku is a web platform designed for young people and adults between 15 and 50 years old, where it mainly focuses on students from EAFIT University without clearly excluding teachers, administrative staff, cleaning and general services personnel and especially aimed at the department of security of the university, since they are the ones in charge of managing the lost and found system at EAFIT, and those who would benefit from this tool. In general, the target audience we are looking for is a mature audience that look for efficiency and comfort in the recovery of lost objects at EAFIT University. Additionally, Seeku is designed to be easy to access and use, making it suitable for both people who are experienced with technology and those who are less familiar with web applications.
 
 ----------------------
-## 2.6 Mockup Search Objects
+## 2.5 Screenshots
 
-![search1](https://github.com/linaballesteros/integrating-project-I/assets/104111033/529ac6f2-29de-4eb9-ac31-650addb03546)
-![search2](https://github.com/linaballesteros/integrating-project-I/assets/104111033/adc95b41-5350-4cb4-8646-2e59be4196d2)
-
-------------------------
-
-# 2.7 Mockup Publish Object
-
-![publishobject](https://github.com/linaballesteros/integrating-project-I/assets/140737132/de3b0859-49d7-44b1-a78c-0eafd8c08954)
-
----------------------------
-# 2.8 Mockup Home 
-
-![home](https://github.com/linaballesteros/integrating-project-I/assets/104111033/2fe5fdc7-3f44-4961-926f-23f6b00da481)
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/d79c9790-c415-47d2-bac8-88278fabc539)
+---------------
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/ea588f9a-4cb9-4b0c-9bb8-1bd9ef360339)
+-----------------
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/9ff51ffb-80ca-42a0-937f-d654148a2414)
 
 -----------------------------
-# 2.9 Mockup Admin Analytics
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/89b90c6d-4ac5-4666-9e03-52bcfabac6d4)
 
-![analisis](https://github.com/linaballesteros/integrating-project-I/assets/104111033/24fdadf6-8cb0-4b2d-92b6-43837933d878)
+----------------------------
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/81d98cbd-c3ac-4a45-a9f1-2b2012dddbf6)
+-----------------------
+![image](https://github.com/linaballesteros/integrating-project-I/assets/140737132/5c568f89-d020-42dd-9fe9-7e27fd2d6f9f)
 
------------------------------
 # 3. Repository
 
 [README.md](https://github.com/linaballesteros/integrating-project-I#readme)
 
 # 4. Video
 
-- [Video](https://youtu.be/ofWBPaVMXjc?si=gAeiQnfBIQJBxU9K)
+- 
 
 --------------------------------
 # 5. Project Management
@@ -116,26 +106,5 @@
 - See [Retrospective](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 - See [Backlog](https://github.com/users/linaballesteros/projects/1)
 
-## 5.1 Retrospectives
+## 5.1 Retrospective
 
-_*What should we continue to do (best practices)?*_
-
-* Regular Communication: We will maintain our commitment to regular communication and collaboration. We'll make sure to have our daily or weekly meetings to discuss progress, issues, and updates because effective communication remains critical to our project's success.
-
-* Testing and Quality Assurance: We will uphold our dedication to testing and quality assurance. We'll continue to test our application regularly for bugs, issues, and security vulnerabilities. We'll also work on implementing automated testing to streamline this process further.
-
-_*What should we start doing (process improvements)?*_
-
-* Code Reviews: We'll initiate a formal code review process if we haven't already. Code reviews can help us identify issues early, enhance code quality, and promote knowledge sharing among team members.
-
-* User Feedback Loop: We'll start collecting and actively seeking user feedback to better understand their needs and pain points. This will guide our development efforts and help us prioritize features and improvements effectively.
-
-* Performance Monitoring: We'll begin monitoring our web application's performance in production. Tools like New Relic or Datadog can help us identify and address performance bottlenecks.
-
-_*What should we stop doing (process problems and bottlenecks)?*_
-
-* Overcommitting: We'll avoid overcommitting to unrealistic deadlines or taking on too many tasks at once. We'll set achievable goals and prioritize work effectively to maintain a sustainable pace.
-
-* Lack of Documentation: We'll cease neglecting documentation. We'll ensure that all team members actively contribute to and maintain documentation to enhance knowledge sharing and ease the onboarding of new team members.
-
-* Uncontrolled Scope Changes: We'll avoid allowing uncontrolled scope changes. We'll clearly define project requirements and adhere to them. Any changes will be documented, reviewed, and approved before implementation.
