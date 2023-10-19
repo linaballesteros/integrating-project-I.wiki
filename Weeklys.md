@@ -253,13 +253,18 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Lina Sofía Ballesteros
-- Last week I started 
+- Last week I started reviewing the requirements that we have left to see which ones we are going to work on.
 
 
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
 -
+
+### Juan Esteban García
+-
+### Lina Sofía Ballesteros
+- This week I am going to meet with the team members to give instructions on how we are going to work on this sprint.
 
 
 ## Are there any obstacles in the way? :speech_balloon:
@@ -268,10 +273,10 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### Juan Esteban García
 -
 ### Lina Sofía Ballesteros
-- 
+- The management of information and the structure of claim requests is complex.
 
 ### As a Team:
-- 
+- As a team we are going to consult about the tools that we need to install or use to develop the corresponding requirements.
 
 --------------------
 # Week 11 :dart:
@@ -285,25 +290,30 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 -
 
 ### Lina Sofía Ballesteros
-- 
+- Last week I started working on organizing the html layouts to reorder the structure of the home and other templates.
 
 
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales
 - 
-
-
-## Are there any obstacles in the way? :speech_balloon:
-### David Grisales:
-- 
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
 - 
 
-### As a Team:
+
+## Are there any obstacles in the way? :speech_balloon:
+
+### David Grisales:
 - 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- Work distribution can be a challenge as some assigned tasks require more time than others.
+
+### As a Team:
+- As a team we are deciding the right styles for the frontend and organizing the requirements in the backlog.
 
 --------------------
 # Week 12 :dart:
