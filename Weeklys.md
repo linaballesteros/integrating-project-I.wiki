@@ -250,8 +250,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I connected a new template with view-function claim.
 
 ### Juan Esteban García
-- 
-
+- I started researching how to do the sprints that I had to do.
 ### Lina Sofía Ballesteros
 - Last week I started reviewing the requirements that we have left to see which ones we are going to work on.
 
@@ -262,7 +261,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to start developing the "notify me" function
 
 ### Juan Esteban García
--
+- I started the implementation with sprints.
 ### Lina Sofía Ballesteros
 - This week I am going to meet with the team members to give instructions on how we are going to work on this sprint.
 
@@ -271,7 +270,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - The lack of knowledge led me to harder work and more time spent in the task I performed this week.
 ### Juan Esteban García
--
+-Procrastination on my part.
 ### Lina Sofía Ballesteros
 - The management of information and the structure of claim requests is complex.
 
@@ -287,7 +286,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I attended the meeting with the teacher to give us feedback about sprint 2.
 
 ### Juan Esteban García
--
+-I asked my team to get me out of class.
 
 ### Lina Sofía Ballesteros
 - Last week I started working on organizing the html layouts to reorder the structure of the home and other templates.
@@ -298,7 +297,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales
 - I am going to start developing "notify me" function
 ### Juan Esteban García
-- 
+- Finish the first part of the profile implementation
 ### Lina Sofía Ballesteros
 - 
 
@@ -308,7 +307,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - New things and more complex diagrams tend to be confusing.
 ### Juan Esteban García
-- 
+- New bugs that were found in the development of the new sprints.
 ### Lina Sofía Ballesteros
 - Work distribution can be a challenge as some assigned tasks require more time than others.
 
@@ -324,7 +323,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I started developing the "notify me" function.
 
 ### Juan Esteban García
-- 
+- I finished the user profile and object history.
 
 ### Lina Sofía Ballesteros
 - Last week I was reviewing the management of the objects in the database, adding new ones with 3 new attributes that teacher Paola recommended  us and that we should use.
@@ -335,7 +334,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales
 - I am going to finish developing the "notify me" function and start implementing RF22.
 ### Juan Esteban García
-- 
+- Organize the project, all folders
 ### Lina Sofía Ballesteros
 - This week I am going to review the diagrams of delivery 3 taking into account the feedback that was given to us to improve them.
 
@@ -345,7 +344,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - I had a problem with my account and that delayed my progress.
 ### Juan Esteban García
-- 
+- A lot of disorder from the beginning to the time of code
 ### Lina Sofía Ballesteros
 - Prioritizing which requirements should be done first, taking into account the time and effort required for this classification.
 
@@ -373,7 +372,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to review sprint 4 requirements.
 
 ### Juan Esteban García
-- 
+- Finish organizing the project by placing each view with its app
 
 ### Lina Sofía Ballesteros
 - This week I am going to specify details of delivery 3 and I am going to fix some bugs on the website.
@@ -382,7 +381,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Using git pull and git push carelessly could ruin my teammate's work.
 ### Juan Esteban García
-- 
+- The bugs that appear during the programming.
 ### Lina Sofía Ballesteros
 - Time management and the difficulty of properly managing team meetings.
 
