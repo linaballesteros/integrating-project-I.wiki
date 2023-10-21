@@ -108,3 +108,29 @@
 
 ## 5.1 Retrospective
 
+_*What should we continue to do (best practices)?*_
+
+* Weekly Meetings: Continue having regular weekly meetings. Consistent communication and updates are crucial for keeping everyone on the same page and addressing any issues promptly.
+
+* Documentation: Keep up with the documentation process, including diagrams, specifications, and backlog. This helps ensure that the project remains well-documented and can be easily maintained or handed over to others in the future.
+
+* Agile Practices: Continue implementing Agile practices. They provide flexibility and adaptability, which is important for student projects that may evolve over time.
+
+* Testing: Continue emphasizing testing and quality assurance practices to ensure that the web application is robust and free of bugs or errors.
+
+_*What should we start doing (process improvements)?*_
+
+* Pair Programming: Introduce pair programming sessions, where two team members work together on coding tasks. This can improve code quality and knowledge sharing.
+
+* Code Reviews: Implement a formal code review process to catch issues and improve the overall quality of the code.
+
+* Prioritization: Focus on prioritizing the left requirements. Prioritization ensures that the most important features are addressed first.
+
+_*What should we stop doing (process problems and bottlenecks)?*_
+
+
+* Ignoring Technical Debt: We should not neglect addressing technical debt and address it as soon as possible to avoid accumulating issues that could slow down development.
+
+* Micromanagement: Trust team members to manage their tasks and avoid unnecessary micromanagement. Instead, focus on clear communication and task prioritization.
+
+* Scope Creep: We should also ensure that the scope of each sprint is well-defined and stick to it, as well as be cautious about allowing last-minute changes that can disrupt the sprint goals.
