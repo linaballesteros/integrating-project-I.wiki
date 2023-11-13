@@ -387,42 +387,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ### As a Team:
 - As a team we are going to meet to organize the sprint review and review the latest details of the delivery.
---------------------
-# Week 14 :dart:
 
-## What did you do last week? :speech_balloon:
-
-### David Grisales:
-- 
-
-### Juan Esteban García
-- 
-
-### Lina Sofía Ballesteros
-- Last week I was reviewing the requirements that we have pending
-
-
-## What are you going to do this week? :speech_balloon:
-
-### David Grisales:
-- 
-
-### Juan Esteban García
-- 
-
-### Lina Sofía Ballesteros
-- This week I am going to work on organizing the backlog and distributing the requirements
-
-## Are there any obstacles in the way? :speech_balloon:
-### David Grisales:
-- 
-### Juan Esteban García
-- 
-### Lina Sofía Ballesteros
-- the management of the frontend and the visual part of the platform
-
-### As a Team:
-- As a team we were doing the retrospective of our sprint.
 --------------------
 # Week 14 :dart:
 
@@ -436,7 +401,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ### Lina Sofía Ballesteros
 - Last week I checked bugs and fixed version errors.
-
+- Also, I was reviewing the requirements that we have pending
 
 ## What are you going to do this week? :speech_balloon:
 
@@ -447,7 +412,8 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - 
 
 ### Lina Sofía Ballesteros
-- I am going to review how I should carry out my assigned requirements.
+- This week I am going to work on organizing the backlog and distributing the requirements
+- Also, I am going to review how I should carry out my assigned requirements.
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
@@ -455,10 +421,11 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
-- the way to organize the page, making it functional and useful at the same time.
+- The management of the frontend and the visual part of the platform
+- The way to organize the page, making it functional and useful at the same time.
 
 ### As a Team:
-- As a team we meet to review what is pending and what we still need to do.
+- As a team we were doing the retrospective of our sprint and and we met to review what is pending and what we still need to do.
 --------------------
 # Week 15 :dart:
 
