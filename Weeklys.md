@@ -429,7 +429,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I reviewed the coming requirements and chose the ones I was going to develop this sprint.
 
 ### Juan Esteban García
 - 
@@ -441,7 +441,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I am going to start planning or sketching how to develop them.
 
 ### Juan Esteban García
 - 
@@ -451,7 +451,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- Random errors use to concern us and delay work.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -465,7 +465,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I started to plan how to implement my assigned requirements, they are suspicious behavior and claim complaints.
 
 ### Juan Esteban García
 - 
@@ -477,7 +477,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I am going to start to develop my requirements.
 
 ### Juan Esteban García
 - 
@@ -487,7 +487,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- Many times, our own commits ruined my coworker's code, because I was using an old version of the project from github.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -501,7 +501,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I worked to fix some errors in the code and started to sketch the claim complaints process.
 
 ### Juan Esteban García
 - 
@@ -513,7 +513,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I am going to complete claim requests and develop suspicious behavior.
 
 ### Juan Esteban García
 - 
@@ -523,7 +523,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- Integration between different parts using github use to ruin our code.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
@@ -538,7 +538,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What did you do last week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I developed suspicious behavior and completed claim complaints.
 
 ### Juan Esteban García
 - 
@@ -550,7 +550,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ## What are you going to do this week? :speech_balloon:
 
 ### David Grisales:
-- 
+- I am going to prepare the pitch for this sprint.
 
 ### Juan Esteban García
 - 
@@ -560,7 +560,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ## Are there any obstacles in the way? :speech_balloon:
 ### David Grisales:
-- 
+- Integration between firebase and django use to lead to errors or delays, that took so much time.
 ### Juan Esteban García
 - 
 ### Lina Sofía Ballesteros
