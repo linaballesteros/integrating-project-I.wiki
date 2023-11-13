@@ -9,11 +9,12 @@
   * [3.3 Deployment View](#33-Deployment-View)
 * [4. Usability Analysis](#4-Usability-Analysis)
 * [5. Repository](#5-Repository)
-* [6. Project Management](#6-Project-Management)
- * [6.1 Backlog](#61-Backlog)
- * [6.2 Weekly Meetings](#62-Weekly-Meetings)
- * [6.3 Retrospective](#63-Retrospective)
-* [7. Sprint Review](#7-Sprint-Review)
+* [6. Video](#5-Video)
+* [7. Project Management](#6-Project-Management)
+ * [7.1 Backlog](#61-Backlog)
+ * [7.2 Weekly Meetings](#62-Weekly-Meetings)
+ * [7.3 Retrospective](#63-Retrospective)
+* [8. Sprint Review](#7-Sprint-Review)
 
 ----------------------------------
 # 1. Project Requirements
@@ -52,21 +53,25 @@
 
 # 5. Repository
 
+[README.md](https://github.com/linaballesteros/integrating-project-I#readme)
+
 -------------------------
-# 6. Project Management
+# 6. Video
 
 ------------------------
-## 6.1 Backlog
+# 7. Project Management
 
+------------------------
+## 7.1 Backlog
+- See [Backlog](https://github.com/users/linaballesteros/projects/1)
 -----------------
-## 6.2 Weekly Meetings
-
+## 7.2 Weekly Meetings
+- See [Weeklys](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 ------------------------
-## 6.3 Retrospective
-
-
+## 7.3 Retrospective
+- See [Retrospective](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 
 --------------------------
-# 7. Sprint Review
+# 8. Sprint Review
 
 ---------------------
