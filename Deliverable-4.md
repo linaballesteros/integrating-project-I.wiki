@@ -89,7 +89,7 @@
 
 -------------------------
 # 6. Video
-
+https://youtu.be/WHgB2SAYEPg
 ------------------------
 # 7. Project Management
 
