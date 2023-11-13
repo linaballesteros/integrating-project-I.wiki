@@ -360,7 +360,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I completed "notify me" function and ID-sending of claiming process.
 
 ### Juan Esteban García
-- 
+- I made the section to reset the password and make each role correspond to its view.
 
 ### Lina Sofía Ballesteros
 - Last week I was working on project analytics and showing the history with updated object information.
