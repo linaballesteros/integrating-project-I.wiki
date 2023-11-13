@@ -387,3 +387,185 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 
 ### As a Team:
 - As a team we are going to meet to organize the sprint review and review the latest details of the delivery.
+--------------------
+# Week 14 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- Last week I was reviewing the requirements that we have pending
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- This week I am going to work on organizing the backlog and distributing the requirements
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- the management of the frontend and the visual part of the platform
+
+### As a Team:
+- As a team we were doing the retrospective of our sprint.
+--------------------
+# Week 14 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- Last week I checked bugs and fixed version errors.
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- I am going to review how I should carry out my assigned requirements.
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- the way to organize the page, making it functional and useful at the same time.
+
+### As a Team:
+- As a team we meet to review what is pending and what we still need to do.
+--------------------
+# Week 15 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- Last week I was working on the notifications or notification center of the project, for the guards to see
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- This week I am going to work on continuing the notification center and I am going to work with David on this part.
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- Version handling in git and errors with certain changes made.
+
+### As a Team:
+- As a team we review the pending requirements and each one of us will focus on what was assigned to us.
+--------------------
+# Week 16 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- Last week I was configuring the claim complaints and a part of the history for the notification center.
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- This week I will work on translating the page into Spanish.
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- Timemanagement knowing that we are in finals and with other deliveries.
+
+### As a Team:
+- As a team we are reviewing the changes that each one has made and helping each other.
+
+--------------------
+# Week 17 :dart:
+
+## What did you do last week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- Last week I was reviewing the translation of the page and configuring some templates.
+
+
+## What are you going to do this week? :speech_balloon:
+
+### David Grisales:
+- 
+
+### Juan Esteban García
+- 
+
+### Lina Sofía Ballesteros
+- This week I am going to prepare everything for the sprint review.
+
+## Are there any obstacles in the way? :speech_balloon:
+### David Grisales:
+- 
+### Juan Esteban García
+- 
+### Lina Sofía Ballesteros
+- The deployment part since the management of the templates was done locally.
+
+### As a Team:
+- As a team we are reviewing the changes that each one has made and helping each other.
+
