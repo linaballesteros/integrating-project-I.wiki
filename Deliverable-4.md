@@ -48,6 +48,13 @@
 
 # 4. Usability Analysis
 
+| Comment / Observation                                   | Possible Improvement Action    | Improvement Implementation (Yes / No) |
+|---------------------------------------------------------|--------------------------------|----------------------------------------|
+| Ask for much information                                  | Add a second date at claim complaint  | Yes                                    |
+| Ask for enough information                               | Make "notify me" message bigger       | Yes                                    |
+| It is very confusing                                       | Do not allow future dates             | Yes                                    |
+| All the information is not shown in the same language   | Fix nonfunctional buttons             | Yes                                    |
+| All the information needed is there                     | ----------------------                 | Yes                                    |
 
 --------------
 
