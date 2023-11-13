@@ -397,11 +397,11 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I reviewed the coming requirements and chose the ones I was going to develop this sprint.
 
 ### Juan Esteban García
-- 
+- I was looking at the requirements that are needed.
 
 ### Lina Sofía Ballesteros
 - Last week I checked bugs and fixed version errors.
-- Also, I was reviewing the requirements that we have pending
+- Also, I was reviewing the requirements that we have pending.
 
 ## What are you going to do this week? :speech_balloon:
 
@@ -409,7 +409,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to start planning or sketching how to develop them.
 
 ### Juan Esteban García
-- 
+- fix errors that occur.
 
 ### Lina Sofía Ballesteros
 - This week I am going to work on organizing the backlog and distributing the requirements
@@ -419,9 +419,9 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Random errors use to concern us and delay work.
 ### Juan Esteban García
-- 
+- The general structure of the page. 
 ### Lina Sofía Ballesteros
-- The management of the frontend and the visual part of the platform
+- The management of the frontend and the visual part of the platform.
 - The way to organize the page, making it functional and useful at the same time.
 
 ### As a Team:
@@ -435,7 +435,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I started to plan how to implement my assigned requirements, they are suspicious behavior and claim complaints.
 
 ### Juan Esteban García
-- 
+- I started the implementation of arranging the views depending on what role you have.
 
 ### Lina Sofía Ballesteros
 - Last week I was working on the notifications or notification center of the project, for the guards to see
@@ -447,7 +447,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to start to develop my requirements.
 
 ### Juan Esteban García
-- 
+- Start working on my requirements.
 
 ### Lina Sofía Ballesteros
 - This week I am going to work on continuing the notification center and I am going to work with David on this part.
@@ -456,7 +456,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Many times, our own commits ruined my coworker's code, because I was using an old version of the project from github.
 ### Juan Esteban García
-- 
+- problems with github. 
 ### Lina Sofía Ballesteros
 - Version handling in git and errors with certain changes made.
 
@@ -471,7 +471,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I worked to fix some errors in the code and started to sketch the claim complaints process.
 
 ### Juan Esteban García
-- 
+- I started looking for different ways to display the page. 
 
 ### Lina Sofía Ballesteros
 - Last week I was configuring the claim complaints and a part of the history for the notification center.
@@ -483,7 +483,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to complete claim requests and develop suspicious behavior.
 
 ### Juan Esteban García
-- 
+- fix different errors that appeared on the page.
 
 ### Lina Sofía Ballesteros
 - This week I will work on translating the page into Spanish.
@@ -492,7 +492,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Integration between different parts using github use to ruin our code.
 ### Juan Esteban García
-- 
+- sync issues with github and team.
 ### Lina Sofía Ballesteros
 - Timemanagement knowing that we are in finals and with other deliveries.
 
@@ -508,7 +508,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I developed suspicious behavior and completed claim complaints.
 
 ### Juan Esteban García
-- 
+- Correct different problems with the deployment of the web application.
 
 ### Lina Sofía Ballesteros
 - Last week I was reviewing the translation of the page and configuring some templates.
@@ -520,7 +520,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 - I am going to prepare the pitch for this sprint.
 
 ### Juan Esteban García
-- 
+- help with the sprint.
 
 ### Lina Sofía Ballesteros
 - This week I am going to prepare everything for the sprint review.
@@ -529,7 +529,7 @@ It can be an obstacle not having certain knowledge when developing delivery 1 an
 ### David Grisales:
 - Integration between firebase and django use to lead to errors or delays, that took so much time.
 ### Juan Esteban García
-- 
+- the new bugs that arise.
 ### Lina Sofía Ballesteros
 - The deployment part since the management of the templates was done locally.
 
