@@ -101,8 +101,36 @@ https://youtu.be/WHgB2SAYEPg
 - See [Weeklys](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 ------------------------
 ## 7.3 Retrospective
-- See [Retrospective](https://github.com/linaballesteros/integrating-project-I/wiki/Weeklys)
 
+### What should we continue doing (best practices)?
+
+1. **Regular planning and review meetings:**
+   - Continue holding planning meetings before each sprint to clearly define goals and tasks.
+   - Post-sprint review meetings are essential to assess progress and receive feedback.
+
+2. **Effective communication:**
+   - Keep using efficient communication channels, such as instant messaging and collaborative tools.
+   - Foster open and transparent communication among team members.
+
+3. **Testing and code review:**
+   - Continue the practice of conducting unit tests and code reviews to ensure software quality.
+   - Share knowledge and best practices during code reviews.
+
+### What should we start doing (process improvements)?
+
+1. **Detailed documentation:**
+   - Begin maintaining more detailed documentation on code, architecture, and processes, facilitating collaboration and understanding of the system.
+
+2. **User satisfaction surveys:**
+   - Start collecting user opinions through surveys to better understand their needs and expectations.
+
+### What should we stop doing (process problems and bottlenecks)?
+
+1. **Procrastination in problem resolution:**
+   - Stop postponing the resolution of problems identified during the sprint. Address them immediately to avoid workload accumulation.
+
+2. **Lack of constructive feedback:**
+   - Stop avoiding constructive criticism. Foster an environment where team members feel comfortable giving and receiving feedback to improve continuously.
 --------------------------
 # 8. Sprint Review
 
